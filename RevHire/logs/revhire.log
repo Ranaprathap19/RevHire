@@ -1,0 +1,1731 @@
+2026-02-08 01:36:31 INFO  UserDAO - Login attempt email=ramu@gmail.com
+2026-02-08 01:36:32 INFO  UserDAO - Login successful email=ramu@gmail.com
+2026-02-08 01:42:51 INFO  UserService - Login request received
+2026-02-08 01:42:51 INFO  UserDAO - Login attempt email=ramu@gmail.com
+2026-02-08 01:42:52 INFO  UserDAO - Login successful email=ramu@gmail.com
+2026-02-08 01:42:52 INFO  UserService - Authentication successful | userId=41 | role=JOB_SEEKER
+2026-02-08 01:44:37 INFO  JobService - Finding job matches | seekerId=41 | skills=Java, Springboot, SQL
+2026-02-08 01:44:37 INFO  JobService - Job match notifications sent | seekerId=41 | jobsFound=0
+2026-02-08 01:51:08 INFO  JobService - Job search request | role=Java Developer | location=Hyderabad | exp=2 | salaryRange=300000–700000 | company=Infosys | type=Full Time
+2026-02-08 01:52:04 INFO  JobService - Job search request | role=Java Developer | location=Hyderabad | exp=3 | salaryRange=300000–700000 | company=Infosys | type=full time
+2026-02-08 01:53:01 INFO  ApplicationService - Job apply request | seekerId=41 | jobId=5
+2026-02-08 01:53:01 INFO  ApplicationService - Application saved | seekerId=41 | jobId=5
+2026-02-08 01:53:01 INFO  NotificationDAO - Creating notification for userId=10 | message=New application received for Job ID 5
+2026-02-08 01:53:01 INFO  NotificationDAO - Notification stored successfully for userId=10
+2026-02-08 01:53:01 INFO  ApplicationService - Employer notified | employerId=10 | jobId=5
+2026-02-08 01:54:44 INFO  ApplicationService - Fetching seeker applications | seekerId=41
+2026-02-08 01:56:45 INFO  ApplicationService - Application withdrawal request | applicationId=21 | reason=not interested for now
+2026-02-08 01:56:45 INFO  ApplicationService - Application withdrawn | applicationId=21
+2026-02-08 01:56:45 INFO  NotificationDAO - Creating notification for userId=10 | message=Candidate withdrew application for Job ID 5
+2026-02-08 01:56:45 INFO  NotificationDAO - Notification stored successfully for userId=10
+2026-02-08 01:56:45 INFO  ApplicationService - Employer notified about withdrawal | employerId=10 | jobId=5
+2026-02-08 01:57:16 INFO  NotificationDAO - Fetching notifications for userId=41
+2026-02-08 01:57:16 INFO  NotificationDAO - Total notifications fetched for userId=41 : 0
+2026-02-08 01:57:47 INFO  UserService - Password change request received for userId=41
+2026-02-08 01:57:47 INFO  UserDAO - Password change requested userId=41
+2026-02-08 01:57:47 INFO  UserDAO - Password updated successfully userId=41
+2026-02-08 01:57:47 INFO  UserService - Password changed successfully | userId=41
+2026-02-08 02:00:52 INFO  UserDAO - Login attempt email=akhil@gmail.com
+2026-02-08 02:00:52 INFO  UserDAO - Login successful email=akhil@gmail.com
+2026-02-08 02:03:49 INFO  JobService - Job post request | employerId=42 | title=Java Developer
+2026-02-08 02:03:49 INFO  JobDAO - Creating job | employerId=42 title=Java Developer
+2026-02-08 02:03:49 INFO  JobDAO - Job created successfully | title=Java Developer
+2026-02-08 02:03:49 INFO  JobService - Job posted successfully | employerId=42 | title=Java Developer
+2026-02-08 02:03:49 INFO  NotificationDAO - Creating notification for userId=41 | message=New job posted matching your skills: Java Developer
+2026-02-08 02:03:49 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 02:03:49 INFO  JobService - Job match notifications sent | jobTitle=Java Developer | seekersNotified=1
+2026-02-08 02:04:36 INFO  ApplicationService - Fetching applicants | jobId=42
+2026-02-08 02:05:45 INFO  ApplicationService - Applicant filter | employerId=42 | skill=Java, Springboot, SQL | edu=B.Tech CSE | exp=2
+2026-02-08 02:05:45 WARN  ApplicationService - No applicants found for filter | employerId=42
+2026-02-08 02:06:34 INFO  ApplicationService - Application status update | applicationId=21 | newStatus=SHORTLISTED
+2026-02-08 02:06:34 INFO  NotificationDAO - Creating notification for userId=41 | message=Your application for Job ID 5 is SHORTLISTED
+2026-02-08 02:06:34 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 02:06:34 INFO  ApplicationService - Seeker notified | seekerId=41 | jobId=5 | status=SHORTLISTED
+2026-02-08 02:06:57 INFO  ApplicationService - Application status update | applicationId=21 | newStatus=REJECTED
+2026-02-08 02:06:57 INFO  NotificationDAO - Creating notification for userId=41 | message=Your application for Job ID 5 is REJECTED
+2026-02-08 02:06:57 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 02:06:57 INFO  ApplicationService - Seeker notified | seekerId=41 | jobId=5 | status=REJECTED
+2026-02-08 02:07:07 INFO  JobService - Fetching jobs for employerId=42
+2026-02-08 02:07:07 INFO  JobService - Fetching application count | jobId=21
+2026-02-08 02:09:42 INFO  JobService - Job update request | employerId=42 | jobId=21
+2026-02-08 02:09:42 INFO  JobDAO - Updating job | jobId=21 employerId=42
+2026-02-08 02:09:42 INFO  JobService - Job updated successfully | jobId=21
+2026-02-08 02:12:13 INFO  JobService - Job close request | employerId=42 | jobId=5
+2026-02-08 02:12:13 INFO  JobDAO - Closing job | jobId=5 employerId=42
+2026-02-08 02:13:30 INFO  JobService - Job reopen request | employerId=42 | jobId=5
+2026-02-08 02:13:30 INFO  JobDAO - Reopening job | jobId=5 employerId=42
+2026-02-08 02:13:46 INFO  JobService - Job delete request | employerId=42 | jobId=5
+2026-02-08 02:13:46 WARN  JobDAO - Deleting job | jobId=5 employerId=42
+2026-02-08 02:13:52 INFO  NotificationDAO - Fetching notifications for userId=42
+2026-02-08 02:13:52 INFO  NotificationDAO - Total notifications fetched for userId=42 : 0
+2026-02-08 02:14:36 INFO  UserDAO - Password change requested userId=42
+2026-02-08 02:14:36 INFO  UserDAO - Password updated successfully userId=42
+2026-02-08 14:28:44 INFO  UserService - Login request received
+2026-02-08 14:28:44 WARN  UserService - Login validation failed: Password is empty for email=ramu@gmail.com
+2026-02-08 14:29:09 INFO  UserService - Login request received
+2026-02-08 14:29:09 INFO  UserDAO - Login attempt email=akhil@gmail.com
+2026-02-08 14:29:10 WARN  UserDAO - Login failed email=akhil@gmail.com
+2026-02-08 14:29:10 WARN  UserService - Authentication failed for email=akhil@gmail.com
+2026-02-08 14:29:41 INFO  UserService - Login request received
+2026-02-08 14:29:41 INFO  UserDAO - Login attempt email=akhil@gmail.com
+2026-02-08 14:29:41 INFO  UserDAO - Login successful email=akhil@gmail.com
+2026-02-08 14:29:41 INFO  UserService - Authentication successful | userId=42 | role=EMPLOYER
+2026-02-08 14:32:01 INFO  JobService - Job post request | employerId=42 | title=SQL Developer
+2026-02-08 14:32:01 INFO  JobDAO - Creating job | employerId=42 title=SQL Developer
+2026-02-08 14:32:01 INFO  JobDAO - Job created successfully | title=SQL Developer
+2026-02-08 14:32:01 INFO  JobService - Job posted successfully | employerId=42 | title=SQL Developer
+2026-02-08 14:32:02 INFO  NotificationDAO - Creating notification for userId=15 | message=New job posted matching your skills: SQL Developer
+2026-02-08 14:32:02 INFO  NotificationDAO - Notification stored successfully for userId=15
+2026-02-08 14:32:02 INFO  NotificationDAO - Creating notification for userId=21 | message=New job posted matching your skills: SQL Developer
+2026-02-08 14:32:02 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 14:32:02 INFO  NotificationDAO - Creating notification for userId=41 | message=New job posted matching your skills: SQL Developer
+2026-02-08 14:32:02 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 14:32:02 INFO  NotificationDAO - Creating notification for userId=2 | message=New job posted matching your skills: SQL Developer
+2026-02-08 14:32:02 INFO  NotificationDAO - Notification stored successfully for userId=2
+2026-02-08 14:32:02 INFO  JobService - Job match notifications sent | jobTitle=SQL Developer | seekersNotified=4
+2026-02-08 14:35:25 INFO  UserService - Login request received
+2026-02-08 14:35:25 INFO  UserDAO - Login attempt email=ramu@gmail.com
+2026-02-08 14:35:25 INFO  UserDAO - Login successful email=ramu@gmail.com
+2026-02-08 14:35:25 INFO  UserService - Authentication successful | userId=41 | role=JOB_SEEKER
+2026-02-08 14:37:58 INFO  ApplicationService - Job apply request | seekerId=41 | jobId=5
+2026-02-08 14:37:58 WARN  ApplicationService - Duplicate apply blocked | seekerId=41 | jobId=5
+2026-02-08 14:38:46 INFO  UserService - Login request received
+2026-02-08 14:38:46 INFO  UserDAO - Login attempt email=akhil@gmail.com
+2026-02-08 14:38:46 INFO  UserDAO - Login successful email=akhil@gmail.com
+2026-02-08 14:38:46 INFO  UserService - Authentication successful | userId=42 | role=EMPLOYER
+2026-02-08 14:38:55 INFO  JobService - Fetching jobs for employerId=42
+2026-02-08 14:38:55 INFO  JobService - Fetching application count | jobId=22
+2026-02-08 14:38:55 INFO  JobService - Fetching application count | jobId=21
+2026-02-08 14:40:33 INFO  UserService - Login request received
+2026-02-08 14:40:33 INFO  UserDAO - Login attempt email=ramu@gmail.com
+2026-02-08 14:40:34 INFO  UserDAO - Login successful email=ramu@gmail.com
+2026-02-08 14:40:34 INFO  UserService - Authentication successful | userId=41 | role=JOB_SEEKER
+2026-02-08 14:41:34 INFO  JobService - Job search request | role=SQL Developer | location=Bangalore | exp=2 | salaryRange=400000–700000 | company=Infosys | type=full time
+2026-02-08 14:42:34 INFO  ApplicationService - Job apply request | seekerId=41 | jobId=22
+2026-02-08 14:42:34 INFO  ApplicationService - Application saved | seekerId=41 | jobId=22
+2026-02-08 14:42:34 INFO  NotificationDAO - Creating notification for userId=42 | message=New application received for Job ID 22
+2026-02-08 14:42:34 INFO  NotificationDAO - Notification stored successfully for userId=42
+2026-02-08 14:42:34 INFO  ApplicationService - Employer notified | employerId=42 | jobId=22
+2026-02-08 14:43:04 INFO  UserService - Login request received
+2026-02-08 14:43:04 WARN  UserService - Login validation failed: Password is empty for email=akhil@1234
+2026-02-08 14:43:16 INFO  UserService - Login request received
+2026-02-08 14:43:16 INFO  UserDAO - Login attempt email=akhil@gmail.com
+2026-02-08 14:43:16 INFO  UserDAO - Login successful email=akhil@gmail.com
+2026-02-08 14:43:16 INFO  UserService - Authentication successful | userId=42 | role=EMPLOYER
+2026-02-08 14:43:22 INFO  ApplicationService - Fetching applicants | jobId=42
+2026-02-08 14:44:18 INFO  ApplicationService - Fetching applicants | jobId=42
+2026-02-08 14:45:06 INFO  UserService - Login request received
+2026-02-08 14:45:06 INFO  UserDAO - Login attempt email=ramu@gmail.com
+2026-02-08 14:45:06 INFO  UserDAO - Login successful email=ramu@gmail.com
+2026-02-08 14:45:06 INFO  UserService - Authentication successful | userId=41 | role=JOB_SEEKER
+2026-02-08 14:45:23 INFO  ApplicationService - Job apply request | seekerId=41 | jobId=42
+2026-02-08 14:45:23 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=42
+2026-02-08 14:46:48 INFO  UserService - Login request received
+2026-02-08 14:46:48 INFO  UserDAO - Login attempt email=akhil@gmail.com
+2026-02-08 14:46:48 INFO  UserDAO - Login successful email=akhil@gmail.com
+2026-02-08 14:46:48 INFO  UserService - Authentication successful | userId=42 | role=EMPLOYER
+2026-02-08 14:47:28 INFO  NotificationDAO - Fetching notifications for userId=42
+2026-02-08 14:47:28 INFO  NotificationDAO - Total notifications fetched for userId=42 : 1
+2026-02-08 15:18:55 INFO  UserService - Login request received
+2026-02-08 15:18:55 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:18:55 INFO  UserService - Login request received
+2026-02-08 15:18:55 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:22:28 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:22:28 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:23:05 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=-1
+2026-02-08 15:23:06 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=-1
+2026-02-08 15:23:37 INFO  UserService - Login request received
+2026-02-08 15:23:37 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:23:37 INFO  UserService - Login request received
+2026-02-08 15:23:37 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:23:38 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=-1
+2026-02-08 15:23:39 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=-1
+2026-02-08 15:23:39 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:23:39 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:37:58 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:38:00 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:38:00 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:38:01 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:38:02 INFO  UserService - Login request received
+2026-02-08 15:38:02 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 15:38:02 INFO  UserService - Login request received
+2026-02-08 15:38:02 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:38:02 INFO  UserService - Login request received
+2026-02-08 15:38:02 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:38:02 INFO  UserService - Login request received
+2026-02-08 15:38:02 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 15:38:04 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 15:38:04 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 15:38:04 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=-1
+2026-02-08 15:38:04 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=-1
+2026-02-08 15:38:04 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:38:04 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:42:03 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:42:05 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:42:05 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:42:05 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:42:05 INFO  UserService - Login request received
+2026-02-08 15:42:05 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 15:42:05 INFO  UserService - Login request received
+2026-02-08 15:42:05 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:42:05 INFO  UserService - Login request received
+2026-02-08 15:42:05 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:42:05 INFO  UserService - Login request received
+2026-02-08 15:42:05 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 15:42:05 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 15:42:05 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 15:42:05 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=-1
+2026-02-08 15:42:06 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=-1
+2026-02-08 15:42:06 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:42:06 WARN  JobService - Validation failed — deadline in past
+2026-02-08 15:42:06 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:42:06 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 15:42:06 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:42:06 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:42:06 ERROR JobService - Job posting failed — job object is null
+2026-02-08 15:43:17 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:43:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:43:20 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:43:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:43:20 INFO  UserService - Login request received
+2026-02-08 15:43:20 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 15:43:20 INFO  UserService - Login request received
+2026-02-08 15:43:20 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:43:20 INFO  UserService - Login request received
+2026-02-08 15:43:20 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:43:20 INFO  UserService - Login request received
+2026-02-08 15:43:20 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 15:43:21 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 15:43:21 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 15:43:21 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 15:43:21 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 15:43:21 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 15:43:21 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 15:43:21 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 15:43:21 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 15:43:21 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 15:43:22 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 15:43:22 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 15:43:22 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 15:43:22 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 15:43:22 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:43:22 WARN  JobService - Validation failed — deadline in past
+2026-02-08 15:43:22 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:43:22 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 15:43:22 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:43:22 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:43:22 ERROR JobService - Job posting failed — job object is null
+2026-02-08 15:44:31 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:44:33 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:44:33 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:44:33 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:44:33 INFO  UserService - Login request received
+2026-02-08 15:44:33 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 15:44:33 INFO  UserService - Login request received
+2026-02-08 15:44:33 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:44:33 INFO  UserService - Login request received
+2026-02-08 15:44:33 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:44:33 INFO  UserService - Login request received
+2026-02-08 15:44:33 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 15:44:34 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 15:44:34 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 15:44:34 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 15:44:34 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 15:44:34 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 15:44:34 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 15:44:34 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 15:44:34 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 15:44:34 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 15:44:34 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 15:44:34 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 15:44:34 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 15:44:34 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 15:44:34 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:44:34 WARN  JobService - Validation failed — deadline in past
+2026-02-08 15:44:34 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:44:34 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 15:44:34 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:44:34 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:44:34 ERROR JobService - Job posting failed — job object is null
+2026-02-08 15:45:03 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:45:04 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:45:04 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:45:05 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:45:05 INFO  UserService - Login request received
+2026-02-08 15:45:05 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 15:45:05 INFO  UserService - Login request received
+2026-02-08 15:45:05 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:45:05 INFO  UserService - Login request received
+2026-02-08 15:45:05 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:45:05 INFO  UserService - Login request received
+2026-02-08 15:45:05 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 15:45:05 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 15:45:05 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 15:45:05 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 15:45:05 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 15:45:05 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 15:45:05 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 15:45:05 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 15:45:05 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 15:45:05 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 15:45:06 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 15:45:06 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 15:45:06 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 15:45:06 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 15:45:06 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:45:06 WARN  JobService - Validation failed — deadline in past
+2026-02-08 15:45:06 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:45:06 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 15:45:06 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:45:06 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:45:06 ERROR JobService - Job posting failed — job object is null
+2026-02-08 15:45:18 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:45:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:45:20 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:45:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:45:20 INFO  UserService - Login request received
+2026-02-08 15:45:20 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 15:45:20 INFO  UserService - Login request received
+2026-02-08 15:45:20 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:45:20 INFO  UserService - Login request received
+2026-02-08 15:45:20 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:45:20 INFO  UserService - Login request received
+2026-02-08 15:45:20 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 15:45:20 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 15:45:20 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 15:45:20 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 15:45:21 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 15:45:21 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 15:45:21 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 15:45:21 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 15:45:21 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 15:45:21 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 15:45:21 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 15:45:21 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 15:45:21 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 15:45:21 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 15:45:21 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:45:21 WARN  JobService - Validation failed — deadline in past
+2026-02-08 15:45:21 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:45:21 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 15:45:21 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:45:21 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:45:21 ERROR JobService - Job posting failed — job object is null
+2026-02-08 15:45:33 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:45:35 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:45:35 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:45:35 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:45:35 INFO  UserService - Login request received
+2026-02-08 15:45:35 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 15:45:35 INFO  UserService - Login request received
+2026-02-08 15:45:35 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:45:35 INFO  UserService - Login request received
+2026-02-08 15:45:35 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:45:35 INFO  UserService - Login request received
+2026-02-08 15:45:35 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 15:45:35 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 15:45:35 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 15:45:35 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 15:45:35 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 15:45:36 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 15:45:36 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 15:45:36 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 15:45:36 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 15:45:36 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 15:45:36 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 15:45:36 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 15:45:36 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 15:45:36 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 15:45:36 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:45:36 WARN  JobService - Validation failed — deadline in past
+2026-02-08 15:45:36 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:45:36 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 15:45:36 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:45:36 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:45:36 ERROR JobService - Job posting failed — job object is null
+2026-02-08 15:45:46 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:45:47 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:45:47 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:45:47 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:45:47 INFO  UserService - Login request received
+2026-02-08 15:45:47 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 15:45:47 INFO  UserService - Login request received
+2026-02-08 15:45:47 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:45:47 INFO  UserService - Login request received
+2026-02-08 15:45:47 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:45:47 INFO  UserService - Login request received
+2026-02-08 15:45:47 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 15:45:48 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 15:45:48 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 15:45:48 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 15:45:48 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 15:45:48 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 15:45:48 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 15:45:48 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 15:45:48 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 15:45:48 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 15:45:48 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 15:45:48 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 15:45:48 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 15:45:48 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 15:45:48 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:45:48 WARN  JobService - Validation failed — deadline in past
+2026-02-08 15:45:48 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:45:48 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 15:45:48 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:45:48 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:45:48 ERROR JobService - Job posting failed — job object is null
+2026-02-08 15:55:55 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:55:55 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:55:55 INFO  UserService - Password change request received for userId=1
+2026-02-08 15:55:55 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 15:55:55 INFO  UserService - Login request received
+2026-02-08 15:55:55 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 15:55:55 INFO  UserService - Login request received
+2026-02-08 15:55:55 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 15:55:55 INFO  UserService - Login request received
+2026-02-08 15:55:55 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 15:55:55 INFO  UserService - Login request received
+2026-02-08 15:55:55 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 15:55:55 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 15:55:55 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 15:55:55 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 15:55:55 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 15:55:55 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 15:55:55 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 15:55:55 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 15:55:55 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 15:55:55 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 15:55:55 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 15:55:55 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 15:55:56 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 15:55:56 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 15:55:56 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:55:56 WARN  JobService - Validation failed — deadline in past
+2026-02-08 15:55:56 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 15:55:56 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 15:55:56 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 15:55:56 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 15:55:56 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:07:12 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:07:12 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:07:12 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:07:12 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:07:12 INFO  UserService - Login request received
+2026-02-08 16:07:12 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 16:07:12 INFO  UserService - Login request received
+2026-02-08 16:07:12 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 16:07:12 INFO  UserService - Login request received
+2026-02-08 16:07:12 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 16:07:12 INFO  UserService - Login request received
+2026-02-08 16:07:12 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 16:07:12 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 16:07:12 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 16:07:12 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 16:07:12 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 16:07:12 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 16:07:12 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 16:07:12 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:07:12 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 16:07:12 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:07:13 INFO  ApplicationService - Application saved | seekerId=1 | jobId=9
+2026-02-08 16:07:13 INFO  NotificationDAO - Creating notification for userId=22 | message=New application received for Job ID 9
+2026-02-08 16:07:13 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:07:13 INFO  ApplicationService - Employer notified | employerId=22 | jobId=9
+2026-02-08 16:07:13 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:07:13 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:07:13 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 16:07:13 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 16:07:13 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 16:07:13 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 16:07:13 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 16:07:13 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:07:13 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 16:07:13 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:07:13 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 16:07:13 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:07:13 WARN  JobService - Validation failed — deadline in past
+2026-02-08 16:07:13 INFO  JobService - Job post request | employerId=1 | title=Developer
+2026-02-08 16:07:13 WARN  JobService - Validation failed — deadline missing
+2026-02-08 16:07:13 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:07:37 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:07:37 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:07:37 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:07:37 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:07:37 INFO  UserService - Login request received
+2026-02-08 16:07:37 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 16:07:37 INFO  UserService - Login request received
+2026-02-08 16:07:37 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 16:07:37 INFO  UserService - Login request received
+2026-02-08 16:07:37 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 16:07:37 INFO  UserService - Login request received
+2026-02-08 16:07:37 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 16:07:37 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 16:07:37 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 16:07:37 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 16:07:38 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 16:07:38 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 16:07:38 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 16:07:38 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:07:38 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 16:07:38 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:07:38 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:07:38 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:07:38 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:07:38 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 16:07:38 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 16:07:38 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 16:07:38 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 16:07:38 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 16:07:38 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:07:38 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 16:07:38 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:07:38 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 16:07:38 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:07:38 WARN  JobService - Validation failed — deadline in past
+2026-02-08 16:07:38 INFO  JobService - Job post request | employerId=1 | title=Developer
+2026-02-08 16:07:38 WARN  JobService - Validation failed — deadline missing
+2026-02-08 16:07:38 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:07:47 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:07:47 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:07:47 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:07:47 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:07:47 INFO  UserService - Login request received
+2026-02-08 16:07:47 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 16:07:48 INFO  UserService - Login request received
+2026-02-08 16:07:48 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 16:07:48 INFO  UserService - Login request received
+2026-02-08 16:07:48 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 16:07:48 INFO  UserService - Login request received
+2026-02-08 16:07:48 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 16:07:48 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 16:07:48 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 16:07:48 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 16:07:48 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 16:07:48 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 16:07:48 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 16:07:48 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:07:48 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 16:07:48 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:07:48 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:07:48 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:07:48 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:07:48 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 16:07:48 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 16:07:48 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 16:07:49 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 16:07:49 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 16:07:49 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:07:49 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 16:07:49 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:07:49 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 16:07:49 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:07:49 WARN  JobService - Validation failed — deadline in past
+2026-02-08 16:07:49 INFO  JobService - Job post request | employerId=1 | title=Developer
+2026-02-08 16:07:49 WARN  JobService - Validation failed — deadline missing
+2026-02-08 16:07:49 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:08:09 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:08:09 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:08:09 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:08:09 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:08:09 INFO  UserService - Login request received
+2026-02-08 16:08:09 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 16:08:09 INFO  UserService - Login request received
+2026-02-08 16:08:09 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 16:08:09 INFO  UserService - Login request received
+2026-02-08 16:08:09 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 16:08:09 INFO  UserService - Login request received
+2026-02-08 16:08:09 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 16:08:09 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 16:08:09 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 16:08:09 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 16:08:09 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 16:08:09 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 16:08:10 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 16:08:10 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:08:10 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 16:08:10 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:08:10 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:08:10 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:08:10 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:08:10 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 16:08:10 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 16:08:10 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 16:08:10 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 16:08:10 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 16:08:10 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:08:10 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 16:08:10 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:08:10 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 16:08:10 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:08:10 WARN  JobService - Validation failed — deadline in past
+2026-02-08 16:08:10 INFO  JobService - Job post request | employerId=1 | title=Developer
+2026-02-08 16:08:10 WARN  JobService - Validation failed — deadline missing
+2026-02-08 16:08:10 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:10:59 INFO  UserDAO - Login attempt email=techcorp1770547257976@test.com
+2026-02-08 16:11:00 INFO  UserDAO - Login successful email=techcorp1770547257976@test.com
+2026-02-08 16:11:00 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:11:00 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:11:00 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:11:00 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:11:00 INFO  UserService - Login request received
+2026-02-08 16:11:00 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 16:11:00 INFO  UserService - Login request received
+2026-02-08 16:11:00 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 16:11:00 INFO  UserService - Login request received
+2026-02-08 16:11:00 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 16:11:00 INFO  UserService - Login request received
+2026-02-08 16:11:00 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 16:11:00 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 16:11:00 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 16:11:00 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 16:11:00 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 16:11:00 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 16:11:01 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 16:11:01 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:11:01 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 16:11:01 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:11:01 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:11:01 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:11:01 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:11:01 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 16:11:01 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 16:11:01 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 16:11:01 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 16:11:01 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 16:11:01 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:11:01 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 16:11:01 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:11:01 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 16:11:01 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:11:01 WARN  JobService - Validation failed — deadline in past
+2026-02-08 16:11:01 INFO  JobService - Job post request | employerId=1 | title=Developer
+2026-02-08 16:11:01 WARN  JobService - Validation failed — deadline missing
+2026-02-08 16:11:01 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:14:30 INFO  UserDAO - Login attempt email=techcorp1770547469303@test.com
+2026-02-08 16:14:31 INFO  UserDAO - Login successful email=techcorp1770547469303@test.com
+2026-02-08 16:14:31 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:14:31 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:14:31 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:14:31 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:14:31 INFO  UserService - Login request received
+2026-02-08 16:14:31 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 16:14:31 INFO  UserService - Login request received
+2026-02-08 16:14:31 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 16:14:31 INFO  UserService - Login request received
+2026-02-08 16:14:31 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 16:14:31 INFO  UserService - Login request received
+2026-02-08 16:14:31 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 16:14:31 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 16:14:31 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 16:14:31 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 16:14:31 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 16:14:31 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 16:14:31 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 16:14:31 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:14:31 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 16:14:31 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:14:32 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:14:32 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:14:32 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:14:32 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 16:14:32 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 16:14:32 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 16:14:32 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 16:14:32 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 16:14:32 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:14:32 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 16:14:32 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:14:32 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 16:14:32 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:14:32 WARN  JobService - Validation failed — deadline in past
+2026-02-08 16:14:32 INFO  JobService - Job post request | employerId=1 | title=Developer
+2026-02-08 16:14:32 WARN  JobService - Validation failed — deadline missing
+2026-02-08 16:14:32 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:17:31 INFO  UserDAO - Login attempt email=techcorp1770547650271@test.com
+2026-02-08 16:17:32 INFO  UserDAO - Login successful email=techcorp1770547650271@test.com
+2026-02-08 16:17:32 INFO  UserDAO - Login attempt email=duplicate1770547652586@test.com
+2026-02-08 16:17:32 INFO  UserDAO - Login successful email=duplicate1770547652586@test.com
+2026-02-08 16:17:33 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:17:33 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:17:33 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:17:33 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:17:33 INFO  UserService - Login request received
+2026-02-08 16:17:33 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 16:17:33 INFO  UserService - Login request received
+2026-02-08 16:17:33 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 16:17:33 INFO  UserService - Login request received
+2026-02-08 16:17:33 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 16:17:33 INFO  UserService - Login request received
+2026-02-08 16:17:33 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 16:17:33 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 16:17:33 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 16:17:33 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 16:17:33 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 16:17:33 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 16:17:33 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 16:17:33 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:17:33 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 16:17:33 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:17:33 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:17:33 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:17:34 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:17:34 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 16:17:34 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 16:17:34 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 16:17:34 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 16:17:34 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 16:17:34 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:17:34 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 16:17:34 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:17:34 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 16:17:34 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:17:34 WARN  JobService - Validation failed — deadline in past
+2026-02-08 16:17:34 INFO  JobService - Job post request | employerId=1 | title=Developer
+2026-02-08 16:17:34 WARN  JobService - Validation failed — deadline missing
+2026-02-08 16:17:34 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:38:17 INFO  UserDAO - Login attempt email=techcorp1770548896289@test.com
+2026-02-08 16:38:17 INFO  UserDAO - Login successful email=techcorp1770548896289@test.com
+2026-02-08 16:38:18 INFO  UserDAO - Login attempt email=duplicate1770548898012@test.com
+2026-02-08 16:38:18 INFO  UserDAO - Login successful email=duplicate1770548898012@test.com
+2026-02-08 16:38:18 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:38:18 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:38:18 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:38:18 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:38:18 INFO  UserService - Login request received
+2026-02-08 16:38:18 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 16:38:18 INFO  UserService - Login request received
+2026-02-08 16:38:18 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 16:38:18 INFO  UserService - Login request received
+2026-02-08 16:38:18 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 16:38:18 INFO  UserService - Login request received
+2026-02-08 16:38:18 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 16:38:18 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 16:38:18 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 16:38:18 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 16:38:18 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 16:38:18 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 16:38:18 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 16:38:18 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:38:18 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 16:38:18 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:38:18 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:38:18 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:38:19 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:38:19 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 16:38:19 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 16:38:19 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 16:38:19 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 16:38:19 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 16:38:19 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:38:19 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 16:38:19 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:38:19 WARN  JobService - Validation failed — deadline in past
+2026-02-08 16:38:19 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:38:19 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 16:38:19 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:48:19 INFO  UserDAO - Login attempt email=techcorp1770549498049@test.com
+2026-02-08 16:48:19 INFO  UserDAO - Login successful email=techcorp1770549498049@test.com
+2026-02-08 16:48:20 INFO  UserDAO - Login attempt email=duplicate1770549499958@test.com
+2026-02-08 16:48:20 INFO  UserDAO - Login successful email=duplicate1770549499958@test.com
+2026-02-08 16:48:20 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:48:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:48:20 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:48:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:48:20 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:48:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:48:20 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:48:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:48:20 INFO  UserService - Login request received
+2026-02-08 16:48:20 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 16:48:20 INFO  UserService - Login request received
+2026-02-08 16:48:20 INFO  UserDAO - Login attempt email=sankar@infosys.com
+2026-02-08 16:48:20 WARN  UserDAO - Login failed email=sankar@infosys.com
+2026-02-08 16:48:20 WARN  UserService - Authentication failed for email=sankar@infosys.com
+2026-02-08 16:48:20 INFO  UserService - Login request received
+2026-02-08 16:48:20 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 16:48:20 INFO  UserService - Login request received
+2026-02-08 16:48:20 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 16:48:20 INFO  UserService - Login request received
+2026-02-08 16:48:20 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 16:48:20 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 16:48:20 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 16:48:20 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 16:48:20 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 16:48:20 INFO  ApplicationService - Fetching applicants | jobId=9
+2026-02-08 16:48:20 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 16:48:21 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 16:48:21 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:48:21 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 16:48:21 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:48:21 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:48:21 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:48:21 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:48:21 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 16:48:21 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 16:48:21 INFO  ApplicationService - Fetching seeker applications | seekerId=1
+2026-02-08 16:48:21 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 16:48:21 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 16:48:21 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 16:48:21 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:48:21 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 16:48:21 INFO  JobService - Job post request | employerId=1 | title=Java Developer
+2026-02-08 16:48:21 INFO  JobDAO - Creating job | employerId=1 title=Java Developer
+2026-02-08 16:48:21 ERROR JobDAO - DB error while creating job | title=Java Developer
+java.sql.SQLIntegrityConstraintViolationException: ORA-02291: integrity constraint (REVHIRE.FK_JOB_EMPLOYER) violated - parent key not found
+
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:702)
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:608)
+	at oracle.jdbc.driver.T4C8Oall.processError(T4C8Oall.java:1335)
+	at oracle.jdbc.driver.T4CTTIfun.receive(T4CTTIfun.java:1041)
+	at oracle.jdbc.driver.T4CTTIfun.doRPC(T4CTTIfun.java:443)
+	at oracle.jdbc.driver.T4C8Oall.doOALL(T4C8Oall.java:533)
+	at oracle.jdbc.driver.T4CPreparedStatement.doOall8(T4CPreparedStatement.java:262)
+	at oracle.jdbc.driver.T4CPreparedStatement.executeForRows(T4CPreparedStatement.java:1392)
+	at oracle.jdbc.driver.OracleStatement.executeSQLStatement(OracleStatement.java:1877)
+	at oracle.jdbc.driver.OracleStatement.doExecuteWithTimeout(OracleStatement.java:1520)
+	at oracle.jdbc.driver.OraclePreparedStatement.executeInternal(OraclePreparedStatement.java:3751)
+	at oracle.jdbc.driver.OraclePreparedStatement.executeLargeUpdate(OraclePreparedStatement.java:4078)
+	at oracle.jdbc.driver.OraclePreparedStatement.executeUpdate(OraclePreparedStatement.java:4049)
+	at oracle.jdbc.driver.OraclePreparedStatementWrapper.executeUpdate(OraclePreparedStatementWrapper.java:997)
+	at dao.JobDAO.insertJob(JobDAO.java:40)
+	at service.JobService.postJob(JobService.java:33)
+	at service.JobServiceTest.postJob_ValidJob_ShouldPass(JobServiceTest.java:98)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:66)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:237)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:58)
+Caused by: oracle.jdbc.OracleDatabaseException: ORA-02291: integrity constraint (REVHIRE.FK_JOB_EMPLOYER) violated - parent key not found
+
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:710)
+	... 84 more
+2026-02-08 16:48:21 INFO  JobService - Job posted successfully | employerId=1 | title=Java Developer
+2026-02-08 16:48:21 INFO  NotificationDAO - Creating notification for userId=15 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:48:21 INFO  NotificationDAO - Notification stored successfully for userId=15
+2026-02-08 16:48:21 INFO  NotificationDAO - Creating notification for userId=21 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:48:21 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:48:21 INFO  NotificationDAO - Creating notification for userId=41 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:48:21 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 16:48:21 INFO  NotificationDAO - Creating notification for userId=1 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:48:22 INFO  NotificationDAO - Notification stored successfully for userId=1
+2026-02-08 16:48:22 INFO  NotificationDAO - Creating notification for userId=4 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:48:22 INFO  NotificationDAO - Notification stored successfully for userId=4
+2026-02-08 16:48:22 INFO  NotificationDAO - Creating notification for userId=17 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:48:22 INFO  NotificationDAO - Notification stored successfully for userId=17
+2026-02-08 16:48:22 INFO  JobService - Job match notifications sent | jobTitle=Java Developer | seekersNotified=6
+2026-02-08 16:48:22 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:48:22 WARN  JobService - Validation failed — deadline in past
+2026-02-08 16:48:22 INFO  JobService - Job delete request | employerId=1 | jobId=1
+2026-02-08 16:48:22 WARN  JobDAO - Deleting job | jobId=1 employerId=1
+2026-02-08 16:48:22 INFO  JobService - Job post request | employerId=1 | title=Dev
+2026-02-08 16:48:22 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 16:48:22 INFO  JobService - Job post request | employerId=1 | title=Developer
+2026-02-08 16:48:22 WARN  JobService - Validation failed — job skills missing
+2026-02-08 16:48:22 INFO  JobService - Job post request | employerId=1 | title=Developer
+2026-02-08 16:48:22 WARN  JobService - Validation failed — deadline missing
+2026-02-08 16:48:22 INFO  JobService - Job reopen request | employerId=1 | jobId=1
+2026-02-08 16:48:22 INFO  JobDAO - Reopening job | jobId=1 employerId=1
+2026-02-08 16:48:22 INFO  JobService - Job close request | employerId=1 | jobId=1
+2026-02-08 16:48:22 INFO  JobDAO - Closing job | jobId=1 employerId=1
+2026-02-08 16:48:22 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:48:22 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 16:48:22 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 16:48:22 INFO  JobService - Job post request | employerId=1 | title=null
+2026-02-08 16:48:22 WARN  JobService - Validation failed — job title missing
+2026-02-08 16:58:18 INFO  EmployerService - Employer registration request received
+2026-02-08 16:58:20 INFO  EmployerService - Employer registered successfully: techcorp1770550098454@test.com
+2026-02-08 16:58:20 INFO  UserDAO - Login attempt email=techcorp1770550098454@test.com
+2026-02-08 16:58:20 INFO  UserDAO - Login successful email=techcorp1770550098454@test.com
+2026-02-08 16:58:20 INFO  EmployerService - Employer registration request received
+2026-02-08 16:58:20 WARN  EmployerService - Registration failed — invalid email format: invalidemail
+2026-02-08 16:58:20 INFO  EmployerService - Employer registration request received
+2026-02-08 16:58:20 WARN  EmployerService - Registration failed — weak password for weak1770550100246@test.com
+2026-02-08 16:58:20 INFO  EmployerService - Employer registration request received
+2026-02-08 16:58:20 WARN  EmployerService - Registration failed — email missing
+2026-02-08 16:58:20 INFO  EmployerService - Employer registration request received
+2026-02-08 16:58:20 WARN  EmployerService - Registration failed — company name missing
+2026-02-08 16:58:20 INFO  EmployerService - Employer registration request received
+2026-02-08 16:58:20 INFO  EmployerService - Employer registered successfully: duplicate1770550100416@test.com
+2026-02-08 16:58:20 INFO  UserDAO - Login attempt email=duplicate1770550100416@test.com
+2026-02-08 16:58:20 INFO  UserDAO - Login successful email=duplicate1770550100416@test.com
+2026-02-08 16:58:20 INFO  EmployerService - Employer registration request received
+2026-02-08 16:58:20 WARN  EmployerService - Registration blocked — duplicate email: duplicate1770550100416@test.com
+2026-02-08 16:58:20 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:58:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:58:20 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:58:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:58:20 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:58:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:58:20 INFO  UserService - Password change request received for userId=1
+2026-02-08 16:58:20 WARN  UserService - Password change rejected: Incorrect current password | userId=1
+2026-02-08 16:58:20 INFO  UserService - Login request received
+2026-02-08 16:58:20 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 16:58:20 INFO  UserService - Login request received
+2026-02-08 16:58:20 INFO  UserDAO - Login attempt email=sankar@infosys.com
+2026-02-08 16:58:20 WARN  UserDAO - Login failed email=sankar@infosys.com
+2026-02-08 16:58:20 WARN  UserService - Authentication failed for email=sankar@infosys.com
+2026-02-08 16:58:20 INFO  UserService - Login request received
+2026-02-08 16:58:20 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 16:58:20 INFO  UserService - Login request received
+2026-02-08 16:58:20 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 16:58:20 INFO  UserService - Login request received
+2026-02-08 16:58:20 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 16:58:21 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 16:58:21 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 16:58:21 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 16:58:21 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 16:58:21 INFO  ApplicationService - Fetching applicants | jobId=9
+2026-02-08 16:58:21 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 16:58:21 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 16:58:21 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:58:21 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 16:58:21 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:58:21 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:58:21 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 16:58:21 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 16:58:21 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 16:58:21 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 16:58:21 INFO  ApplicationService - Fetching seeker applications | seekerId=1
+2026-02-08 16:58:21 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 16:58:22 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 16:58:22 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 16:58:22 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 16:58:22 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 16:58:22 INFO  EmployerService - Employer registration request received
+2026-02-08 16:58:22 INFO  EmployerService - Employer registered successfully: jobtest1770550102108@test.com
+2026-02-08 16:58:22 INFO  UserDAO - Login attempt email=jobtest1770550102108@test.com
+2026-02-08 16:58:22 INFO  UserDAO - Login successful email=jobtest1770550102108@test.com
+2026-02-08 16:58:22 INFO  JobService - Job post request | employerId=83 | title=Java Developer
+2026-02-08 16:58:22 INFO  JobDAO - Creating job | employerId=83 title=Java Developer
+2026-02-08 16:58:22 INFO  JobDAO - Job created successfully | title=Java Developer
+2026-02-08 16:58:22 INFO  JobService - Job posted successfully | employerId=83 | title=Java Developer
+2026-02-08 16:58:22 INFO  NotificationDAO - Creating notification for userId=15 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:58:22 INFO  NotificationDAO - Notification stored successfully for userId=15
+2026-02-08 16:58:22 INFO  NotificationDAO - Creating notification for userId=21 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:58:22 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 16:58:22 INFO  NotificationDAO - Creating notification for userId=41 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:58:22 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 16:58:22 INFO  NotificationDAO - Creating notification for userId=1 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:58:22 INFO  NotificationDAO - Notification stored successfully for userId=1
+2026-02-08 16:58:22 INFO  NotificationDAO - Creating notification for userId=4 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:58:22 INFO  NotificationDAO - Notification stored successfully for userId=4
+2026-02-08 16:58:22 INFO  NotificationDAO - Creating notification for userId=17 | message=New job posted matching your skills: Java Developer
+2026-02-08 16:58:22 INFO  NotificationDAO - Notification stored successfully for userId=17
+2026-02-08 16:58:22 INFO  JobService - Job match notifications sent | jobTitle=Java Developer | seekersNotified=6
+2026-02-08 16:58:22 INFO  JobService - Job post request | employerId=83 | title=Dev
+2026-02-08 16:58:22 WARN  JobService - Validation failed — deadline in past
+2026-02-08 16:58:22 INFO  JobService - Job delete request | employerId=83 | jobId=1
+2026-02-08 16:58:22 WARN  JobDAO - Deleting job | jobId=1 employerId=83
+2026-02-08 16:58:22 INFO  JobService - Job post request | employerId=83 | title=Dev
+2026-02-08 16:58:22 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 16:58:22 INFO  JobService - Job post request | employerId=83 | title=Developer
+2026-02-08 16:58:22 WARN  JobService - Validation failed — job skills missing
+2026-02-08 16:58:22 INFO  JobService - Job post request | employerId=83 | title=Developer
+2026-02-08 16:58:22 WARN  JobService - Validation failed — deadline missing
+2026-02-08 16:58:22 INFO  JobService - Job reopen request | employerId=83 | jobId=1
+2026-02-08 16:58:22 INFO  JobDAO - Reopening job | jobId=1 employerId=83
+2026-02-08 16:58:22 INFO  JobService - Job close request | employerId=83 | jobId=1
+2026-02-08 16:58:22 INFO  JobDAO - Closing job | jobId=1 employerId=83
+2026-02-08 16:58:22 ERROR JobService - Job posting failed — job object is null
+2026-02-08 16:58:22 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 16:58:22 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 16:58:22 INFO  JobService - Job post request | employerId=83 | title=null
+2026-02-08 16:58:22 WARN  JobService - Validation failed — job title missing
+2026-02-08 17:07:20 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:22 INFO  EmployerService - Employer registered successfully: techcorp1770550640794@test.com
+2026-02-08 17:07:22 INFO  UserDAO - Login attempt email=techcorp1770550640794@test.com
+2026-02-08 17:07:22 INFO  UserDAO - Login successful email=techcorp1770550640794@test.com
+2026-02-08 17:07:22 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:22 WARN  EmployerService - Registration failed — invalid email format: invalidemail
+2026-02-08 17:07:22 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:22 WARN  EmployerService - Registration failed — weak password for weak1770550642807@test.com
+2026-02-08 17:07:22 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:22 WARN  EmployerService - Registration failed — email missing
+2026-02-08 17:07:22 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:23 WARN  EmployerService - Registration failed — company name missing
+2026-02-08 17:07:23 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:23 INFO  EmployerService - Employer registered successfully: duplicate1770550643061@test.com
+2026-02-08 17:07:23 INFO  UserDAO - Login attempt email=duplicate1770550643061@test.com
+2026-02-08 17:07:23 INFO  UserDAO - Login successful email=duplicate1770550643061@test.com
+2026-02-08 17:07:23 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:23 WARN  EmployerService - Registration blocked — duplicate email: duplicate1770550643061@test.com
+2026-02-08 17:07:23 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:23 INFO  EmployerService - Employer registered successfully: pass1770550643491@test.com
+2026-02-08 17:07:23 INFO  UserDAO - Login attempt email=pass1770550643491@test.com
+2026-02-08 17:07:23 INFO  UserDAO - Login successful email=pass1770550643491@test.com
+2026-02-08 17:07:23 INFO  UserService - Password change request received for userId=86
+2026-02-08 17:07:23 WARN  UserService - Password change rejected: Incorrect current password | userId=86
+2026-02-08 17:07:23 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:23 INFO  EmployerService - Employer registered successfully: weak1770550643687@test.com
+2026-02-08 17:07:23 INFO  UserDAO - Login attempt email=weak1770550643687@test.com
+2026-02-08 17:07:23 INFO  UserDAO - Login successful email=weak1770550643687@test.com
+2026-02-08 17:07:23 INFO  UserService - Password change request received for userId=87
+2026-02-08 17:07:23 WARN  UserService - Password change rejected: Weak new password | userId=87
+2026-02-08 17:07:23 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:23 INFO  EmployerService - Employer registered successfully: success1770550643852@test.com
+2026-02-08 17:07:23 INFO  UserDAO - Login attempt email=success1770550643852@test.com
+2026-02-08 17:07:23 INFO  UserDAO - Login successful email=success1770550643852@test.com
+2026-02-08 17:07:23 INFO  UserService - Password change request received for userId=88
+2026-02-08 17:07:24 INFO  UserDAO - Password change requested userId=88
+2026-02-08 17:07:24 INFO  UserDAO - Password updated successfully userId=88
+2026-02-08 17:07:24 INFO  UserService - Password changed successfully | userId=88
+2026-02-08 17:07:24 INFO  UserService - Password change request received for userId=88
+2026-02-08 17:07:24 INFO  UserDAO - Password change requested userId=88
+2026-02-08 17:07:24 INFO  UserDAO - Password updated successfully userId=88
+2026-02-08 17:07:24 INFO  UserService - Password changed successfully | userId=88
+2026-02-08 17:07:24 INFO  UserService - Login request received
+2026-02-08 17:07:24 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 17:07:24 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:24 INFO  EmployerService - Employer registered successfully: login1770550644169@test.com
+2026-02-08 17:07:24 INFO  UserDAO - Login attempt email=login1770550644169@test.com
+2026-02-08 17:07:24 INFO  UserDAO - Login successful email=login1770550644169@test.com
+2026-02-08 17:07:24 INFO  UserService - Login request received
+2026-02-08 17:07:24 INFO  UserDAO - Login attempt email=login1770550644169@test.com
+2026-02-08 17:07:24 INFO  UserDAO - Login successful email=login1770550644169@test.com
+2026-02-08 17:07:24 INFO  UserService - Authentication successful | userId=89 | role=EMPLOYER
+2026-02-08 17:07:24 INFO  UserService - Login request received
+2026-02-08 17:07:24 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 17:07:24 INFO  UserService - Login request received
+2026-02-08 17:07:24 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 17:07:24 INFO  UserService - Login request received
+2026-02-08 17:07:24 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 17:07:24 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 17:07:24 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 17:07:24 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 17:07:24 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 17:07:24 INFO  ApplicationService - Fetching applicants | jobId=9
+2026-02-08 17:07:24 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 17:07:24 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 17:07:24 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 17:07:24 INFO  ApplicationService - Seeker notified | seekerId=21 | jobId=9 | status=SHORTLISTED
+2026-02-08 17:07:24 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 17:07:24 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 17:07:24 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 17:07:25 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 17:07:25 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 17:07:25 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 17:07:25 INFO  ApplicationService - Fetching seeker applications | seekerId=1
+2026-02-08 17:07:25 INFO  ApplicationService - Application withdrawal request | applicationId=1 | reason=Changed mind
+2026-02-08 17:07:25 INFO  ApplicationService - Application withdrawn | applicationId=1
+2026-02-08 17:07:25 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 17:07:25 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 17:07:25 INFO  ApplicationService - Employer notified about withdrawal | employerId=22 | jobId=9
+2026-02-08 17:07:25 INFO  EmployerService - Employer registration request received
+2026-02-08 17:07:25 INFO  EmployerService - Employer registered successfully: jobtest1770550645348@test.com
+2026-02-08 17:07:25 INFO  UserDAO - Login attempt email=jobtest1770550645348@test.com
+2026-02-08 17:07:25 INFO  UserDAO - Login successful email=jobtest1770550645348@test.com
+2026-02-08 17:07:25 INFO  JobService - Job post request | employerId=90 | title=Java Developer
+2026-02-08 17:07:25 INFO  JobDAO - Creating job | employerId=90 title=Java Developer
+2026-02-08 17:07:25 INFO  JobDAO - Job created successfully | title=Java Developer
+2026-02-08 17:07:25 INFO  JobService - Job posted successfully | employerId=90 | title=Java Developer
+2026-02-08 17:07:25 INFO  NotificationDAO - Creating notification for userId=15 | message=New job posted matching your skills: Java Developer
+2026-02-08 17:07:25 INFO  NotificationDAO - Notification stored successfully for userId=15
+2026-02-08 17:07:25 INFO  NotificationDAO - Creating notification for userId=21 | message=New job posted matching your skills: Java Developer
+2026-02-08 17:07:25 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 17:07:25 INFO  NotificationDAO - Creating notification for userId=41 | message=New job posted matching your skills: Java Developer
+2026-02-08 17:07:25 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 17:07:25 INFO  NotificationDAO - Creating notification for userId=1 | message=New job posted matching your skills: Java Developer
+2026-02-08 17:07:25 INFO  NotificationDAO - Notification stored successfully for userId=1
+2026-02-08 17:07:25 INFO  NotificationDAO - Creating notification for userId=4 | message=New job posted matching your skills: Java Developer
+2026-02-08 17:07:25 INFO  NotificationDAO - Notification stored successfully for userId=4
+2026-02-08 17:07:25 INFO  NotificationDAO - Creating notification for userId=17 | message=New job posted matching your skills: Java Developer
+2026-02-08 17:07:25 INFO  NotificationDAO - Notification stored successfully for userId=17
+2026-02-08 17:07:25 INFO  JobService - Job match notifications sent | jobTitle=Java Developer | seekersNotified=6
+2026-02-08 17:07:25 INFO  JobService - Job post request | employerId=90 | title=Dev
+2026-02-08 17:07:25 WARN  JobService - Validation failed — deadline in past
+2026-02-08 17:07:25 INFO  JobService - Job delete request | employerId=90 | jobId=1
+2026-02-08 17:07:25 WARN  JobDAO - Deleting job | jobId=1 employerId=90
+2026-02-08 17:07:25 INFO  JobService - Job post request | employerId=90 | title=Dev
+2026-02-08 17:07:25 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 17:07:25 INFO  JobService - Job post request | employerId=90 | title=Developer
+2026-02-08 17:07:25 WARN  JobService - Validation failed — job skills missing
+2026-02-08 17:07:25 INFO  JobService - Job post request | employerId=90 | title=Developer
+2026-02-08 17:07:25 WARN  JobService - Validation failed — deadline missing
+2026-02-08 17:07:25 INFO  JobService - Job reopen request | employerId=90 | jobId=1
+2026-02-08 17:07:25 INFO  JobDAO - Reopening job | jobId=1 employerId=90
+2026-02-08 17:07:25 INFO  JobService - Job close request | employerId=90 | jobId=1
+2026-02-08 17:07:25 INFO  JobDAO - Closing job | jobId=1 employerId=90
+2026-02-08 17:07:26 ERROR JobService - Job posting failed — job object is null
+2026-02-08 17:07:26 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 17:07:26 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 17:07:26 INFO  JobService - Job post request | employerId=90 | title=null
+2026-02-08 17:07:26 WARN  JobService - Validation failed — job title missing
+2026-02-08 18:04:54 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:56 INFO  EmployerService - Employer registered successfully: techcorp1770554094449@test.com
+2026-02-08 18:04:56 INFO  UserDAO - Login attempt email=techcorp1770554094449@test.com
+2026-02-08 18:04:56 INFO  UserDAO - Login successful email=techcorp1770554094449@test.com
+2026-02-08 18:04:56 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:56 WARN  EmployerService - Registration failed — invalid email format: invalidemail
+2026-02-08 18:04:56 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:56 WARN  EmployerService - Registration failed — weak password for weak1770554096572@test.com
+2026-02-08 18:04:56 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:56 WARN  EmployerService - Registration failed — email missing
+2026-02-08 18:04:56 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:56 WARN  EmployerService - Registration failed — company name missing
+2026-02-08 18:04:56 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:56 INFO  EmployerService - Employer registered successfully: duplicate1770554096786@test.com
+2026-02-08 18:04:56 INFO  UserDAO - Login attempt email=duplicate1770554096786@test.com
+2026-02-08 18:04:56 INFO  UserDAO - Login successful email=duplicate1770554096786@test.com
+2026-02-08 18:04:56 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:57 WARN  EmployerService - Registration blocked — duplicate email: duplicate1770554096786@test.com
+2026-02-08 18:04:57 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:57 INFO  EmployerService - Employer registered successfully: pass1770554097105@test.com
+2026-02-08 18:04:57 INFO  UserDAO - Login attempt email=pass1770554097105@test.com
+2026-02-08 18:04:57 INFO  UserDAO - Login successful email=pass1770554097105@test.com
+2026-02-08 18:04:57 INFO  UserService - Password change request received for userId=93
+2026-02-08 18:04:57 WARN  UserService - Password change rejected: Incorrect current password | userId=93
+2026-02-08 18:04:57 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:57 INFO  EmployerService - Employer registered successfully: weak1770554097378@test.com
+2026-02-08 18:04:57 INFO  UserDAO - Login attempt email=weak1770554097378@test.com
+2026-02-08 18:04:57 INFO  UserDAO - Login successful email=weak1770554097378@test.com
+2026-02-08 18:04:57 INFO  UserService - Password change request received for userId=94
+2026-02-08 18:04:57 WARN  UserService - Password change rejected: Weak new password | userId=94
+2026-02-08 18:04:57 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:57 INFO  EmployerService - Employer registered successfully: success1770554097548@test.com
+2026-02-08 18:04:57 INFO  UserDAO - Login attempt email=success1770554097548@test.com
+2026-02-08 18:04:57 INFO  UserDAO - Login successful email=success1770554097548@test.com
+2026-02-08 18:04:57 INFO  UserService - Password change request received for userId=95
+2026-02-08 18:04:57 INFO  UserDAO - Password change requested userId=95
+2026-02-08 18:04:57 INFO  UserDAO - Password updated successfully userId=95
+2026-02-08 18:04:57 INFO  UserService - Password changed successfully | userId=95
+2026-02-08 18:04:57 INFO  UserService - Password change request received for userId=95
+2026-02-08 18:04:57 INFO  UserDAO - Password change requested userId=95
+2026-02-08 18:04:57 INFO  UserDAO - Password updated successfully userId=95
+2026-02-08 18:04:57 INFO  UserService - Password changed successfully | userId=95
+2026-02-08 18:04:57 INFO  UserService - Login request received
+2026-02-08 18:04:57 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 18:04:57 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:58 INFO  EmployerService - Employer registered successfully: login1770554097958@test.com
+2026-02-08 18:04:58 INFO  UserDAO - Login attempt email=login1770554097958@test.com
+2026-02-08 18:04:58 INFO  UserDAO - Login successful email=login1770554097958@test.com
+2026-02-08 18:04:58 INFO  UserService - Login request received
+2026-02-08 18:04:58 INFO  UserDAO - Login attempt email=login1770554097958@test.com
+2026-02-08 18:04:58 INFO  UserDAO - Login successful email=login1770554097958@test.com
+2026-02-08 18:04:58 INFO  UserService - Authentication successful | userId=96 | role=EMPLOYER
+2026-02-08 18:04:58 INFO  UserService - Login request received
+2026-02-08 18:04:58 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 18:04:58 INFO  UserService - Login request received
+2026-02-08 18:04:58 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 18:04:58 INFO  UserService - Login request received
+2026-02-08 18:04:58 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 18:04:58 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 18:04:58 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 18:04:58 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 18:04:58 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 18:04:58 INFO  ApplicationService - Fetching applicants | jobId=9
+2026-02-08 18:04:58 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 18:04:58 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 18:04:58 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 18:04:58 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 18:04:58 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 18:04:58 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 18:04:58 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 18:04:58 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 18:04:58 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 18:04:59 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 18:04:59 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 18:04:59 INFO  EmployerService - Employer registration request received
+2026-02-08 18:04:59 INFO  EmployerService - Employer registered successfully: jobtest1770554099244@test.com
+2026-02-08 18:04:59 INFO  UserDAO - Login attempt email=jobtest1770554099244@test.com
+2026-02-08 18:04:59 INFO  UserDAO - Login successful email=jobtest1770554099244@test.com
+2026-02-08 18:04:59 INFO  JobService - Job post request | employerId=97 | title=Java Developer
+2026-02-08 18:04:59 INFO  JobDAO - Creating job | employerId=97 title=Java Developer
+2026-02-08 18:04:59 INFO  JobDAO - Job created successfully | title=Java Developer
+2026-02-08 18:04:59 INFO  JobService - Job posted successfully | employerId=97 | title=Java Developer
+2026-02-08 18:04:59 INFO  NotificationDAO - Creating notification for userId=15 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:04:59 INFO  NotificationDAO - Notification stored successfully for userId=15
+2026-02-08 18:04:59 INFO  NotificationDAO - Creating notification for userId=21 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:04:59 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 18:04:59 INFO  NotificationDAO - Creating notification for userId=41 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:04:59 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 18:04:59 INFO  NotificationDAO - Creating notification for userId=1 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:04:59 INFO  NotificationDAO - Notification stored successfully for userId=1
+2026-02-08 18:04:59 INFO  NotificationDAO - Creating notification for userId=4 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:04:59 INFO  NotificationDAO - Notification stored successfully for userId=4
+2026-02-08 18:04:59 INFO  NotificationDAO - Creating notification for userId=17 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:04:59 INFO  NotificationDAO - Notification stored successfully for userId=17
+2026-02-08 18:04:59 INFO  JobService - Job match notifications sent | jobTitle=Java Developer | seekersNotified=6
+2026-02-08 18:04:59 INFO  JobService - Job post request | employerId=97 | title=Dev
+2026-02-08 18:04:59 WARN  JobService - Validation failed — deadline in past
+2026-02-08 18:04:59 INFO  JobService - Job delete request | employerId=97 | jobId=1
+2026-02-08 18:04:59 WARN  JobDAO - Deleting job | jobId=1 employerId=97
+2026-02-08 18:04:59 INFO  JobService - Job post request | employerId=97 | title=Dev
+2026-02-08 18:04:59 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 18:04:59 INFO  JobService - Job post request | employerId=97 | title=Developer
+2026-02-08 18:04:59 WARN  JobService - Validation failed — job skills missing
+2026-02-08 18:04:59 INFO  JobService - Job post request | employerId=97 | title=Developer
+2026-02-08 18:04:59 WARN  JobService - Validation failed — deadline missing
+2026-02-08 18:04:59 INFO  JobService - Job reopen request | employerId=97 | jobId=1
+2026-02-08 18:04:59 INFO  JobDAO - Reopening job | jobId=1 employerId=97
+2026-02-08 18:04:59 INFO  JobService - Job close request | employerId=97 | jobId=1
+2026-02-08 18:04:59 INFO  JobDAO - Closing job | jobId=1 employerId=97
+2026-02-08 18:05:00 ERROR JobService - Job posting failed — job object is null
+2026-02-08 18:05:00 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 18:05:00 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 18:05:00 INFO  JobService - Job post request | employerId=97 | title=null
+2026-02-08 18:05:00 WARN  JobService - Validation failed — job title missing
+2026-02-08 18:05:32 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:34 INFO  EmployerService - Employer registered successfully: techcorp1770554132875@test.com
+2026-02-08 18:05:34 INFO  UserDAO - Login attempt email=techcorp1770554132875@test.com
+2026-02-08 18:05:34 INFO  UserDAO - Login successful email=techcorp1770554132875@test.com
+2026-02-08 18:05:34 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:34 WARN  EmployerService - Registration failed — invalid email format: invalidemail
+2026-02-08 18:05:34 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:34 WARN  EmployerService - Registration failed — weak password for weak1770554134625@test.com
+2026-02-08 18:05:34 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:34 WARN  EmployerService - Registration failed — email missing
+2026-02-08 18:05:34 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:34 WARN  EmployerService - Registration failed — company name missing
+2026-02-08 18:05:34 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:34 INFO  EmployerService - Employer registered successfully: duplicate1770554134855@test.com
+2026-02-08 18:05:34 INFO  UserDAO - Login attempt email=duplicate1770554134855@test.com
+2026-02-08 18:05:34 INFO  UserDAO - Login successful email=duplicate1770554134855@test.com
+2026-02-08 18:05:34 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:35 WARN  EmployerService - Registration blocked — duplicate email: duplicate1770554134855@test.com
+2026-02-08 18:05:35 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:35 INFO  EmployerService - Employer registered successfully: pass1770554135048@test.com
+2026-02-08 18:05:35 INFO  UserDAO - Login attempt email=pass1770554135048@test.com
+2026-02-08 18:05:35 INFO  UserDAO - Login successful email=pass1770554135048@test.com
+2026-02-08 18:05:35 INFO  UserService - Password change request received for userId=100
+2026-02-08 18:05:35 WARN  UserService - Password change rejected: Incorrect current password | userId=100
+2026-02-08 18:05:35 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:35 INFO  EmployerService - Employer registered successfully: weak1770554135220@test.com
+2026-02-08 18:05:35 INFO  UserDAO - Login attempt email=weak1770554135220@test.com
+2026-02-08 18:05:35 INFO  UserDAO - Login successful email=weak1770554135220@test.com
+2026-02-08 18:05:35 INFO  UserService - Password change request received for userId=101
+2026-02-08 18:05:35 WARN  UserService - Password change rejected: Weak new password | userId=101
+2026-02-08 18:05:35 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:35 INFO  EmployerService - Employer registered successfully: success1770554135419@test.com
+2026-02-08 18:05:35 INFO  UserDAO - Login attempt email=success1770554135419@test.com
+2026-02-08 18:05:35 INFO  UserDAO - Login successful email=success1770554135419@test.com
+2026-02-08 18:05:35 INFO  UserService - Password change request received for userId=102
+2026-02-08 18:05:35 INFO  UserDAO - Password change requested userId=102
+2026-02-08 18:05:35 INFO  UserDAO - Password updated successfully userId=102
+2026-02-08 18:05:35 INFO  UserService - Password changed successfully | userId=102
+2026-02-08 18:05:35 INFO  UserService - Password change request received for userId=102
+2026-02-08 18:05:35 INFO  UserDAO - Password change requested userId=102
+2026-02-08 18:05:35 INFO  UserDAO - Password updated successfully userId=102
+2026-02-08 18:05:35 INFO  UserService - Password changed successfully | userId=102
+2026-02-08 18:05:35 INFO  UserService - Login request received
+2026-02-08 18:05:35 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 18:05:35 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:35 INFO  EmployerService - Employer registered successfully: login1770554135742@test.com
+2026-02-08 18:05:35 INFO  UserDAO - Login attempt email=login1770554135742@test.com
+2026-02-08 18:05:35 INFO  UserDAO - Login successful email=login1770554135742@test.com
+2026-02-08 18:05:35 INFO  UserService - Login request received
+2026-02-08 18:05:35 INFO  UserDAO - Login attempt email=login1770554135742@test.com
+2026-02-08 18:05:35 INFO  UserDAO - Login successful email=login1770554135742@test.com
+2026-02-08 18:05:35 INFO  UserService - Authentication successful | userId=103 | role=EMPLOYER
+2026-02-08 18:05:35 INFO  UserService - Login request received
+2026-02-08 18:05:35 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 18:05:35 INFO  UserService - Login request received
+2026-02-08 18:05:35 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 18:05:35 INFO  UserService - Login request received
+2026-02-08 18:05:35 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 18:05:35 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 18:05:35 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 18:05:36 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 18:05:36 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 18:05:36 INFO  ApplicationService - Fetching applicants | jobId=9
+2026-02-08 18:05:36 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 18:05:36 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 18:05:36 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 18:05:36 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 18:05:36 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 18:05:36 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 18:05:36 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 18:05:36 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 18:05:36 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 18:05:36 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 18:05:36 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 18:05:37 INFO  EmployerService - Employer registration request received
+2026-02-08 18:05:37 INFO  EmployerService - Employer registered successfully: jobtest1770554137003@test.com
+2026-02-08 18:05:37 INFO  UserDAO - Login attempt email=jobtest1770554137003@test.com
+2026-02-08 18:05:37 INFO  UserDAO - Login successful email=jobtest1770554137003@test.com
+2026-02-08 18:05:37 INFO  JobService - Job post request | employerId=104 | title=Java Developer
+2026-02-08 18:05:37 INFO  JobDAO - Creating job | employerId=104 title=Java Developer
+2026-02-08 18:05:37 INFO  JobDAO - Job created successfully | title=Java Developer
+2026-02-08 18:05:37 INFO  JobService - Job posted successfully | employerId=104 | title=Java Developer
+2026-02-08 18:05:37 INFO  NotificationDAO - Creating notification for userId=15 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:05:37 INFO  NotificationDAO - Notification stored successfully for userId=15
+2026-02-08 18:05:37 INFO  NotificationDAO - Creating notification for userId=21 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:05:37 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 18:05:37 INFO  NotificationDAO - Creating notification for userId=41 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:05:37 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 18:05:37 INFO  NotificationDAO - Creating notification for userId=1 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:05:37 INFO  NotificationDAO - Notification stored successfully for userId=1
+2026-02-08 18:05:37 INFO  NotificationDAO - Creating notification for userId=4 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:05:37 INFO  NotificationDAO - Notification stored successfully for userId=4
+2026-02-08 18:05:37 INFO  NotificationDAO - Creating notification for userId=17 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:05:37 INFO  NotificationDAO - Notification stored successfully for userId=17
+2026-02-08 18:05:37 INFO  JobService - Job match notifications sent | jobTitle=Java Developer | seekersNotified=6
+2026-02-08 18:05:37 INFO  JobService - Job post request | employerId=104 | title=Dev
+2026-02-08 18:05:37 WARN  JobService - Validation failed — deadline in past
+2026-02-08 18:05:37 INFO  JobService - Job delete request | employerId=104 | jobId=1
+2026-02-08 18:05:37 WARN  JobDAO - Deleting job | jobId=1 employerId=104
+2026-02-08 18:05:37 INFO  JobService - Job post request | employerId=104 | title=Dev
+2026-02-08 18:05:37 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 18:05:37 INFO  JobService - Job post request | employerId=104 | title=Developer
+2026-02-08 18:05:37 WARN  JobService - Validation failed — job skills missing
+2026-02-08 18:05:37 INFO  JobService - Job post request | employerId=104 | title=Developer
+2026-02-08 18:05:37 WARN  JobService - Validation failed — deadline missing
+2026-02-08 18:05:37 INFO  JobService - Job reopen request | employerId=104 | jobId=1
+2026-02-08 18:05:37 INFO  JobDAO - Reopening job | jobId=1 employerId=104
+2026-02-08 18:05:37 INFO  JobService - Job close request | employerId=104 | jobId=1
+2026-02-08 18:05:37 INFO  JobDAO - Closing job | jobId=1 employerId=104
+2026-02-08 18:05:37 ERROR JobService - Job posting failed — job object is null
+2026-02-08 18:05:37 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 18:05:37 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 18:05:37 INFO  JobService - Job post request | employerId=104 | title=null
+2026-02-08 18:05:37 WARN  JobService - Validation failed — job title missing
+2026-02-08 18:06:49 INFO  UserDAO - Login attempt email=teja@gmail.com
+2026-02-08 18:06:49 INFO  UserDAO - Login successful email=teja@gmail.com
+2026-02-08 18:08:01 INFO  JobService - Finding job matches | seekerId=105 | skills=Automation Testing
+2026-02-08 18:08:01 INFO  JobService - Job match notifications sent | seekerId=105 | jobsFound=0
+2026-02-08 18:09:21 INFO  ResumeService - Creating new resume | seekerId=105
+2026-02-08 18:11:40 INFO  JobService - Job search request | role=Java Developer | location=Hyderabad | exp=3 | salaryRange=400000–700000 | company=Infosys | type=full time
+2026-02-08 18:12:41 INFO  ApplicationService - Job apply request | seekerId=105 | jobId=22
+2026-02-08 18:12:41 INFO  ApplicationService - Application saved | seekerId=105 | jobId=22
+2026-02-08 18:12:41 INFO  NotificationDAO - Creating notification for userId=42 | message=New application received for Job ID 22
+2026-02-08 18:12:41 INFO  NotificationDAO - Notification stored successfully for userId=42
+2026-02-08 18:12:41 INFO  ApplicationService - Employer notified | employerId=42 | jobId=22
+2026-02-08 18:16:58 INFO  NotificationDAO - Fetching notifications for userId=105
+2026-02-08 18:16:58 INFO  NotificationDAO - Total notifications fetched for userId=105 : 0
+2026-02-08 18:17:43 INFO  UserService - Password change request received for userId=105
+2026-02-08 18:17:43 INFO  UserDAO - Password change requested userId=105
+2026-02-08 18:17:43 INFO  UserDAO - Password updated successfully userId=105
+2026-02-08 18:17:43 INFO  UserService - Password changed successfully | userId=105
+2026-02-08 18:22:43 INFO  UserService - Login request received
+2026-02-08 18:22:43 INFO  UserDAO - Login attempt email=akhil@gmail.com
+2026-02-08 18:22:43 INFO  UserDAO - Login successful email=akhil@gmail.com
+2026-02-08 18:22:43 INFO  UserService - Authentication successful | userId=42 | role=EMPLOYER
+2026-02-08 18:24:17 INFO  ApplicationService - Application status update | applicationId=24 | newStatus=SHORTLISTED
+2026-02-08 18:24:18 INFO  NotificationDAO - Creating notification for userId=105 | message=Your application for Job ID 22 is SHORTLISTED
+2026-02-08 18:24:18 INFO  NotificationDAO - Notification stored successfully for userId=105
+2026-02-08 18:25:08 INFO  UserService - Login request received
+2026-02-08 18:25:08 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 18:25:22 INFO  UserService - Login request received
+2026-02-08 18:25:22 INFO  UserDAO - Login attempt email=teja@gmail.com
+2026-02-08 18:25:22 WARN  UserDAO - Login failed email=teja@gmail.com
+2026-02-08 18:25:22 WARN  UserService - Authentication failed for email=teja@gmail.com
+2026-02-08 18:25:53 INFO  UserService - Login request received
+2026-02-08 18:25:53 INFO  UserDAO - Login attempt email=teja@gmail.com
+2026-02-08 18:25:53 INFO  UserDAO - Login successful email=teja@gmail.com
+2026-02-08 18:25:53 INFO  UserService - Authentication successful | userId=105 | role=JOB_SEEKER
+2026-02-08 18:25:59 INFO  NotificationDAO - Fetching notifications for userId=105
+2026-02-08 18:25:59 INFO  NotificationDAO - Total notifications fetched for userId=105 : 1
+2026-02-08 18:25:59 INFO  NotificationDAO - Marking notifications as read for userId=105
+2026-02-08 18:25:59 INFO  NotificationDAO - Notifications marked as read for userId=105 | updatedRows=1
+2026-02-08 18:29:11 INFO  EmployerService - Employer registration request received
+2026-02-08 18:29:11 INFO  EmployerService - Employer registered successfully: sunny@tcs.com
+2026-02-08 18:29:11 INFO  UserDAO - Login attempt email=sunny@tcs.com
+2026-02-08 18:29:11 INFO  UserDAO - Login successful email=sunny@tcs.com
+2026-02-08 18:31:46 INFO  UserService - Login request received
+2026-02-08 18:31:46 INFO  UserDAO - Login attempt email=sunny@tcs.com
+2026-02-08 18:31:48 INFO  UserDAO - Login successful email=sunny@tcs.com
+2026-02-08 18:31:48 INFO  UserService - Authentication successful | userId=106 | role=EMPLOYER
+2026-02-08 18:33:00 INFO  JobService - Job post request | employerId=106 | title=Automation Tester
+2026-02-08 18:33:00 INFO  JobDAO - Creating job | employerId=106 title=Automation Tester
+2026-02-08 18:33:00 INFO  JobDAO - Job created successfully | title=Automation Tester
+2026-02-08 18:33:00 INFO  JobService - Job posted successfully | employerId=106 | title=Automation Tester
+2026-02-08 18:33:00 INFO  NotificationDAO - Creating notification for userId=105 | message=New job posted matching your skills: Automation Tester
+2026-02-08 18:33:01 INFO  NotificationDAO - Notification stored successfully for userId=105
+2026-02-08 18:33:01 INFO  JobService - Job match notifications sent | jobTitle=Automation Tester | seekersNotified=1
+2026-02-08 18:33:31 INFO  ApplicationService - Fetching applicants | jobId=106
+2026-02-08 18:34:50 INFO  UserService - Login request received
+2026-02-08 18:34:50 INFO  UserDAO - Login attempt email=sunny@tcs.com
+2026-02-08 18:34:51 INFO  UserDAO - Login successful email=sunny@tcs.com
+2026-02-08 18:34:51 INFO  UserService - Authentication successful | userId=106 | role=EMPLOYER
+2026-02-08 18:35:42 INFO  ApplicationService - Application status update | applicationId=22 | newStatus=SHORTLISTED
+2026-02-08 18:35:42 INFO  NotificationDAO - Creating notification for userId=41 | message=Your application for Job ID 22 is SHORTLISTED
+2026-02-08 18:35:42 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 18:35:57 INFO  ApplicationService - Application status update | applicationId=22 | newStatus=REJECTED
+2026-02-08 18:35:57 INFO  NotificationDAO - Creating notification for userId=41 | message=Your application for Job ID 22 is REJECTED
+2026-02-08 18:35:57 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 18:36:07 INFO  ApplicationService - Application status update | applicationId=22 | newStatus=REJECTED
+2026-02-08 18:36:07 INFO  NotificationDAO - Creating notification for userId=41 | message=Your application for Job ID 22 is REJECTED
+2026-02-08 18:36:07 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 18:36:13 INFO  JobService - Fetching jobs for employerId=106
+2026-02-08 18:36:13 INFO  JobService - Fetching application count | jobId=28
+2026-02-08 18:38:03 INFO  JobService - Job update request | employerId=106 | jobId=28
+2026-02-08 18:38:03 INFO  JobDAO - Updating job | jobId=28 employerId=106
+2026-02-08 18:38:03 INFO  JobService - Job updated successfully | jobId=28
+2026-02-08 18:38:10 INFO  JobService - Fetching jobs for employerId=106
+2026-02-08 18:38:10 INFO  JobService - Fetching application count | jobId=28
+2026-02-08 18:39:30 INFO  JobService - Job close request | employerId=106 | jobId=28
+2026-02-08 18:39:30 INFO  JobDAO - Closing job | jobId=28 employerId=106
+2026-02-08 18:39:37 INFO  JobService - Job reopen request | employerId=106 | jobId=22
+2026-02-08 18:39:37 INFO  JobDAO - Reopening job | jobId=22 employerId=106
+2026-02-08 18:40:19 INFO  JobService - Job reopen request | employerId=106 | jobId=28
+2026-02-08 18:40:19 INFO  JobDAO - Reopening job | jobId=28 employerId=106
+2026-02-08 18:40:28 INFO  JobService - Job delete request | employerId=106 | jobId=28
+2026-02-08 18:40:28 WARN  JobDAO - Deleting job | jobId=28 employerId=106
+2026-02-08 18:40:38 INFO  JobService - Fetching jobs for employerId=106
+2026-02-08 18:40:55 INFO  NotificationDAO - Fetching notifications for userId=106
+2026-02-08 18:40:55 INFO  NotificationDAO - Total notifications fetched for userId=106 : 0
+2026-02-08 18:42:03 INFO  EmployerService - Company profile update requested for employerId=106
+2026-02-08 18:42:03 INFO  EmployerService - Company profile updated for employerId=106
+2026-02-08 18:50:27 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:29 INFO  EmployerService - Employer registered successfully: techcorp1770556827927@test.com
+2026-02-08 18:50:29 INFO  UserDAO - Login attempt email=techcorp1770556827927@test.com
+2026-02-08 18:50:29 INFO  UserDAO - Login successful email=techcorp1770556827927@test.com
+2026-02-08 18:50:29 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:29 WARN  EmployerService - Registration failed — invalid email format: invalidemail
+2026-02-08 18:50:29 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:29 WARN  EmployerService - Registration failed — weak password for weak1770556829662@test.com
+2026-02-08 18:50:29 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:29 WARN  EmployerService - Registration failed — email missing
+2026-02-08 18:50:29 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:29 WARN  EmployerService - Registration failed — company name missing
+2026-02-08 18:50:29 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:29 INFO  EmployerService - Employer registered successfully: duplicate1770556829815@test.com
+2026-02-08 18:50:29 INFO  UserDAO - Login attempt email=duplicate1770556829815@test.com
+2026-02-08 18:50:30 INFO  UserDAO - Login successful email=duplicate1770556829815@test.com
+2026-02-08 18:50:30 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:30 WARN  EmployerService - Registration blocked — duplicate email: duplicate1770556829815@test.com
+2026-02-08 18:50:30 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:30 INFO  EmployerService - Employer registered successfully: pass1770556830112@test.com
+2026-02-08 18:50:30 INFO  UserDAO - Login attempt email=pass1770556830112@test.com
+2026-02-08 18:50:30 INFO  UserDAO - Login successful email=pass1770556830112@test.com
+2026-02-08 18:50:30 INFO  UserService - Password change request received for userId=109
+2026-02-08 18:50:30 WARN  UserService - Password change rejected: Incorrect current password | userId=109
+2026-02-08 18:50:30 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:30 INFO  EmployerService - Employer registered successfully: weak1770556830343@test.com
+2026-02-08 18:50:30 INFO  UserDAO - Login attempt email=weak1770556830343@test.com
+2026-02-08 18:50:30 INFO  UserDAO - Login successful email=weak1770556830343@test.com
+2026-02-08 18:50:30 INFO  UserService - Password change request received for userId=110
+2026-02-08 18:50:30 WARN  UserService - Password change rejected: Weak new password | userId=110
+2026-02-08 18:50:30 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:30 INFO  EmployerService - Employer registered successfully: success1770556830526@test.com
+2026-02-08 18:50:30 INFO  UserDAO - Login attempt email=success1770556830526@test.com
+2026-02-08 18:50:30 INFO  UserDAO - Login successful email=success1770556830526@test.com
+2026-02-08 18:50:30 INFO  UserService - Password change request received for userId=111
+2026-02-08 18:50:30 INFO  UserDAO - Password change requested userId=111
+2026-02-08 18:50:30 INFO  UserDAO - Password updated successfully userId=111
+2026-02-08 18:50:30 INFO  UserService - Password changed successfully | userId=111
+2026-02-08 18:50:30 INFO  UserService - Password change request received for userId=111
+2026-02-08 18:50:30 INFO  UserDAO - Password change requested userId=111
+2026-02-08 18:50:30 INFO  UserDAO - Password updated successfully userId=111
+2026-02-08 18:50:30 INFO  UserService - Password changed successfully | userId=111
+2026-02-08 18:50:30 INFO  UserService - Login request received
+2026-02-08 18:50:30 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 18:50:30 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:30 INFO  EmployerService - Employer registered successfully: login1770556830819@test.com
+2026-02-08 18:50:30 INFO  UserDAO - Login attempt email=login1770556830819@test.com
+2026-02-08 18:50:30 INFO  UserDAO - Login successful email=login1770556830819@test.com
+2026-02-08 18:50:30 INFO  UserService - Login request received
+2026-02-08 18:50:30 INFO  UserDAO - Login attempt email=login1770556830819@test.com
+2026-02-08 18:50:30 INFO  UserDAO - Login successful email=login1770556830819@test.com
+2026-02-08 18:50:30 INFO  UserService - Authentication successful | userId=112 | role=EMPLOYER
+2026-02-08 18:50:31 INFO  UserService - Login request received
+2026-02-08 18:50:31 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 18:50:31 INFO  UserService - Login request received
+2026-02-08 18:50:31 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 18:50:31 INFO  UserService - Login request received
+2026-02-08 18:50:31 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 18:50:31 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 18:50:31 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 18:50:31 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 18:50:31 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 18:50:31 INFO  ApplicationService - Fetching applicants | jobId=9
+2026-02-08 18:50:31 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 18:50:31 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 18:50:31 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 18:50:31 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 18:50:31 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 18:50:31 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 18:50:31 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 18:50:31 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 18:50:31 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 18:50:32 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 18:50:32 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 18:50:32 INFO  EmployerService - Employer registration request received
+2026-02-08 18:50:32 INFO  EmployerService - Employer registered successfully: jobtest1770556832065@test.com
+2026-02-08 18:50:32 INFO  UserDAO - Login attempt email=jobtest1770556832065@test.com
+2026-02-08 18:50:32 INFO  UserDAO - Login successful email=jobtest1770556832065@test.com
+2026-02-08 18:50:32 INFO  JobService - Job post request | employerId=113 | title=Java Developer
+2026-02-08 18:50:32 INFO  JobDAO - Creating job | employerId=113 title=Java Developer
+2026-02-08 18:50:32 INFO  JobDAO - Job created successfully | title=Java Developer
+2026-02-08 18:50:32 INFO  JobService - Job posted successfully | employerId=113 | title=Java Developer
+2026-02-08 18:50:32 INFO  NotificationDAO - Creating notification for userId=15 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:50:32 INFO  NotificationDAO - Notification stored successfully for userId=15
+2026-02-08 18:50:32 INFO  NotificationDAO - Creating notification for userId=21 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:50:32 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 18:50:32 INFO  NotificationDAO - Creating notification for userId=41 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:50:32 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 18:50:32 INFO  NotificationDAO - Creating notification for userId=1 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:50:32 INFO  NotificationDAO - Notification stored successfully for userId=1
+2026-02-08 18:50:32 INFO  NotificationDAO - Creating notification for userId=4 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:50:32 INFO  NotificationDAO - Notification stored successfully for userId=4
+2026-02-08 18:50:32 INFO  NotificationDAO - Creating notification for userId=17 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:50:32 INFO  NotificationDAO - Notification stored successfully for userId=17
+2026-02-08 18:50:32 INFO  JobService - Job match notifications sent | jobTitle=Java Developer | seekersNotified=6
+2026-02-08 18:50:32 INFO  JobService - Job post request | employerId=113 | title=Dev
+2026-02-08 18:50:32 WARN  JobService - Validation failed — deadline in past
+2026-02-08 18:50:32 INFO  JobService - Job delete request | employerId=113 | jobId=1
+2026-02-08 18:50:32 WARN  JobDAO - Deleting job | jobId=1 employerId=113
+2026-02-08 18:50:32 INFO  JobService - Job post request | employerId=113 | title=Dev
+2026-02-08 18:50:32 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 18:50:32 INFO  JobService - Job post request | employerId=113 | title=Developer
+2026-02-08 18:50:32 WARN  JobService - Validation failed — job skills missing
+2026-02-08 18:50:32 INFO  JobService - Job post request | employerId=113 | title=Developer
+2026-02-08 18:50:32 WARN  JobService - Validation failed — deadline missing
+2026-02-08 18:50:32 INFO  JobService - Job reopen request | employerId=113 | jobId=1
+2026-02-08 18:50:32 INFO  JobDAO - Reopening job | jobId=1 employerId=113
+2026-02-08 18:50:32 INFO  JobService - Job close request | employerId=113 | jobId=1
+2026-02-08 18:50:32 INFO  JobDAO - Closing job | jobId=1 employerId=113
+2026-02-08 18:50:32 ERROR JobService - Job posting failed — job object is null
+2026-02-08 18:50:32 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 18:50:32 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 18:50:32 INFO  JobService - Job post request | employerId=113 | title=null
+2026-02-08 18:50:32 WARN  JobService - Validation failed — job title missing
+2026-02-08 18:52:08 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:10 INFO  EmployerService - Employer registered successfully: techcorp1770556928449@test.com
+2026-02-08 18:52:10 INFO  UserDAO - Login attempt email=techcorp1770556928449@test.com
+2026-02-08 18:52:10 INFO  UserDAO - Login successful email=techcorp1770556928449@test.com
+2026-02-08 18:52:10 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:10 WARN  EmployerService - Registration failed — invalid email format: invalidemail
+2026-02-08 18:52:10 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:10 WARN  EmployerService - Registration failed — weak password for weak1770556930294@test.com
+2026-02-08 18:52:10 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:10 WARN  EmployerService - Registration failed — email missing
+2026-02-08 18:52:10 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:10 WARN  EmployerService - Registration failed — company name missing
+2026-02-08 18:52:10 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:10 INFO  EmployerService - Employer registered successfully: duplicate1770556930521@test.com
+2026-02-08 18:52:10 INFO  UserDAO - Login attempt email=duplicate1770556930521@test.com
+2026-02-08 18:52:10 INFO  UserDAO - Login successful email=duplicate1770556930521@test.com
+2026-02-08 18:52:10 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:10 WARN  EmployerService - Registration blocked — duplicate email: duplicate1770556930521@test.com
+2026-02-08 18:52:10 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:10 INFO  EmployerService - Employer registered successfully: pass1770556930818@test.com
+2026-02-08 18:52:10 INFO  UserDAO - Login attempt email=pass1770556930818@test.com
+2026-02-08 18:52:11 INFO  UserDAO - Login successful email=pass1770556930818@test.com
+2026-02-08 18:52:11 INFO  UserService - Password change request received for userId=116
+2026-02-08 18:52:11 WARN  UserService - Password change rejected: Incorrect current password | userId=116
+2026-02-08 18:52:11 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:11 INFO  EmployerService - Employer registered successfully: weak1770556931072@test.com
+2026-02-08 18:52:11 INFO  UserDAO - Login attempt email=weak1770556931072@test.com
+2026-02-08 18:52:11 INFO  UserDAO - Login successful email=weak1770556931072@test.com
+2026-02-08 18:52:11 INFO  UserService - Password change request received for userId=117
+2026-02-08 18:52:11 WARN  UserService - Password change rejected: Weak new password | userId=117
+2026-02-08 18:52:11 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:11 INFO  EmployerService - Employer registered successfully: success1770556931323@test.com
+2026-02-08 18:52:11 INFO  UserDAO - Login attempt email=success1770556931323@test.com
+2026-02-08 18:52:11 INFO  UserDAO - Login successful email=success1770556931323@test.com
+2026-02-08 18:52:11 INFO  UserService - Password change request received for userId=118
+2026-02-08 18:52:11 INFO  UserDAO - Password change requested userId=118
+2026-02-08 18:52:11 INFO  UserDAO - Password updated successfully userId=118
+2026-02-08 18:52:11 INFO  UserService - Password changed successfully | userId=118
+2026-02-08 18:52:11 INFO  UserService - Password change request received for userId=118
+2026-02-08 18:52:11 INFO  UserDAO - Password change requested userId=118
+2026-02-08 18:52:11 INFO  UserDAO - Password updated successfully userId=118
+2026-02-08 18:52:11 INFO  UserService - Password changed successfully | userId=118
+2026-02-08 18:52:11 INFO  UserService - Login request received
+2026-02-08 18:52:11 WARN  UserService - Login validation failed: Invalid email format
+2026-02-08 18:52:11 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:11 INFO  EmployerService - Employer registered successfully: login1770556931742@test.com
+2026-02-08 18:52:11 INFO  UserDAO - Login attempt email=login1770556931742@test.com
+2026-02-08 18:52:11 INFO  UserDAO - Login successful email=login1770556931742@test.com
+2026-02-08 18:52:11 INFO  UserService - Login request received
+2026-02-08 18:52:11 INFO  UserDAO - Login attempt email=login1770556931742@test.com
+2026-02-08 18:52:12 INFO  UserDAO - Login successful email=login1770556931742@test.com
+2026-02-08 18:52:12 INFO  UserService - Authentication successful | userId=119 | role=EMPLOYER
+2026-02-08 18:52:12 INFO  UserService - Login request received
+2026-02-08 18:52:12 WARN  UserService - Login validation failed: Password is empty for email=abc@gmail.com
+2026-02-08 18:52:12 INFO  UserService - Login request received
+2026-02-08 18:52:12 WARN  UserService - Login validation failed: Email is empty
+2026-02-08 18:52:12 INFO  UserService - Login request received
+2026-02-08 18:52:12 INFO  UserDAO - Login attempt email=notexist@gmail.com
+2026-02-08 18:52:12 WARN  UserDAO - Login failed email=notexist@gmail.com
+2026-02-08 18:52:12 WARN  UserService - Authentication failed for email=notexist@gmail.com
+2026-02-08 18:52:12 INFO  ApplicationService - Job apply request | seekerId=9999 | jobId=9
+2026-02-08 18:52:12 WARN  ApplicationService - Apply rejected — resume missing | seekerId=9999
+2026-02-08 18:52:12 INFO  ApplicationService - Fetching applicants | jobId=9
+2026-02-08 18:52:12 INFO  ApplicationService - Application status update | applicationId=1 | newStatus=SHORTLISTED
+2026-02-08 18:52:12 INFO  NotificationDAO - Creating notification for userId=21 | message=Your application for Job ID 9 is SHORTLISTED
+2026-02-08 18:52:12 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 18:52:12 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 18:52:12 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 18:52:12 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9
+2026-02-08 18:52:12 WARN  ApplicationService - Duplicate apply blocked | seekerId=1 | jobId=9
+2026-02-08 18:52:12 INFO  ApplicationService - Job apply request | seekerId=1 | jobId=9999
+2026-02-08 18:52:12 WARN  ApplicationService - Apply rejected — job not found or closed | jobId=9999
+2026-02-08 18:52:13 INFO  NotificationDAO - Creating notification for userId=22 | message=Candidate withdrew application for Job ID 9
+2026-02-08 18:52:13 INFO  NotificationDAO - Notification stored successfully for userId=22
+2026-02-08 18:52:13 INFO  EmployerService - Employer registration request received
+2026-02-08 18:52:13 INFO  EmployerService - Employer registered successfully: jobtest1770556933339@test.com
+2026-02-08 18:52:13 INFO  UserDAO - Login attempt email=jobtest1770556933339@test.com
+2026-02-08 18:52:13 INFO  UserDAO - Login successful email=jobtest1770556933339@test.com
+2026-02-08 18:52:13 INFO  JobService - Job post request | employerId=120 | title=Java Developer
+2026-02-08 18:52:13 INFO  JobDAO - Creating job | employerId=120 title=Java Developer
+2026-02-08 18:52:13 INFO  JobDAO - Job created successfully | title=Java Developer
+2026-02-08 18:52:13 INFO  JobService - Job posted successfully | employerId=120 | title=Java Developer
+2026-02-08 18:52:13 INFO  NotificationDAO - Creating notification for userId=15 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:52:13 INFO  NotificationDAO - Notification stored successfully for userId=15
+2026-02-08 18:52:13 INFO  NotificationDAO - Creating notification for userId=21 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:52:13 INFO  NotificationDAO - Notification stored successfully for userId=21
+2026-02-08 18:52:13 INFO  NotificationDAO - Creating notification for userId=41 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:52:13 INFO  NotificationDAO - Notification stored successfully for userId=41
+2026-02-08 18:52:13 INFO  NotificationDAO - Creating notification for userId=1 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:52:13 INFO  NotificationDAO - Notification stored successfully for userId=1
+2026-02-08 18:52:13 INFO  NotificationDAO - Creating notification for userId=4 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:52:13 INFO  NotificationDAO - Notification stored successfully for userId=4
+2026-02-08 18:52:13 INFO  NotificationDAO - Creating notification for userId=17 | message=New job posted matching your skills: Java Developer
+2026-02-08 18:52:13 INFO  NotificationDAO - Notification stored successfully for userId=17
+2026-02-08 18:52:13 INFO  JobService - Job match notifications sent | jobTitle=Java Developer | seekersNotified=6
+2026-02-08 18:52:13 INFO  JobService - Job post request | employerId=120 | title=Dev
+2026-02-08 18:52:13 WARN  JobService - Validation failed — deadline in past
+2026-02-08 18:52:13 INFO  JobService - Job delete request | employerId=120 | jobId=1
+2026-02-08 18:52:13 WARN  JobDAO - Deleting job | jobId=1 employerId=120
+2026-02-08 18:52:13 INFO  JobService - Job post request | employerId=120 | title=Dev
+2026-02-08 18:52:13 WARN  JobService - Validation failed — salary range incorrect
+2026-02-08 18:52:13 INFO  JobService - Job post request | employerId=120 | title=Developer
+2026-02-08 18:52:13 WARN  JobService - Validation failed — job skills missing
+2026-02-08 18:52:13 INFO  JobService - Job post request | employerId=120 | title=Developer
+2026-02-08 18:52:13 WARN  JobService - Validation failed — deadline missing
+2026-02-08 18:52:13 INFO  JobService - Job reopen request | employerId=120 | jobId=1
+2026-02-08 18:52:13 INFO  JobDAO - Reopening job | jobId=1 employerId=120
+2026-02-08 18:52:14 INFO  JobService - Job close request | employerId=120 | jobId=1
+2026-02-08 18:52:14 INFO  JobDAO - Closing job | jobId=1 employerId=120
+2026-02-08 18:52:14 ERROR JobService - Job posting failed — job object is null
+2026-02-08 18:52:14 INFO  JobService - Job update request | employerId=0 | jobId=0
+2026-02-08 18:52:14 WARN  JobService - Job update rejected — invalid jobId or employerId
+2026-02-08 18:52:14 INFO  JobService - Job post request | employerId=120 | title=null
+2026-02-08 18:52:14 WARN  JobService - Validation failed — job title missing
+2026-02-08 18:53:28 INFO  UserDAO - Login attempt email=virat@gmail.co
+2026-02-08 18:53:28 INFO  UserDAO - Login successful email=virat@gmail.co
+2026-02-08 21:54:54 INFO  UserDAO - Login attempt email=rohit45@gmail.com
+2026-02-08 21:54:54 INFO  UserDAO - Login successful email=rohit45@gmail.com
+2026-02-08 21:57:57 INFO  JobService - Finding job matches | seekerId=122 | skills=Python, Sql
+2026-02-08 21:57:57 INFO  JobService - Job match notifications sent | seekerId=122 | jobsFound=0
+2026-02-08 22:01:19 INFO  ResumeService - Creating new resume | seekerId=122
+2026-02-08 22:07:32 INFO  EmployerService - Employer registration request received
+2026-02-08 22:07:32 INFO  EmployerService - Employer registered successfully: rahul123@gmail.com
+2026-02-08 22:07:32 INFO  UserDAO - Login attempt email=rahul123@gmail.com
+2026-02-08 22:07:32 INFO  UserDAO - Login successful email=rahul123@gmail.com
+2026-02-08 22:13:42 INFO  UserService - Login request received
+2026-02-08 22:13:42 INFO  UserDAO - Login attempt email=rahul123@gmail.com
+2026-02-08 22:13:43 INFO  UserDAO - Login successful email=rahul123@gmail.com
+2026-02-08 22:13:43 INFO  UserService - Authentication successful | userId=123 | role=EMPLOYER
+2026-02-08 22:14:56 INFO  JobService - Job post request | employerId=123 | title=Python Developer
+2026-02-08 22:14:56 INFO  JobDAO - Creating job | employerId=123 title=Python Developer
+2026-02-08 22:14:57 INFO  JobDAO - Job created successfully | title=Python Developer
+2026-02-08 22:14:57 INFO  JobService - Job posted successfully | employerId=123 | title=Python Developer
+2026-02-08 22:14:57 INFO  NotificationDAO - Creating notification for userId=122 | message=New job posted matching your skills: Python Developer
+2026-02-08 22:14:57 INFO  NotificationDAO - Notification stored successfully for userId=122
+2026-02-08 22:14:57 INFO  NotificationDAO - Creating notification for userId=1 | message=New job posted matching your skills: Python Developer
+2026-02-08 22:14:57 INFO  NotificationDAO - Notification stored successfully for userId=1
+2026-02-08 22:14:57 INFO  NotificationDAO - Creating notification for userId=2 | message=New job posted matching your skills: Python Developer
+2026-02-08 22:14:57 INFO  NotificationDAO - Notification stored successfully for userId=2
+2026-02-08 22:14:57 INFO  JobService - Job match notifications sent | jobTitle=Python Developer | seekersNotified=3
+2026-02-08 22:18:04 INFO  UserService - Login request received
+2026-02-08 22:18:04 INFO  UserDAO - Login attempt email=rohit45@gmail.com
+2026-02-08 22:18:05 INFO  UserDAO - Login successful email=rohit45@gmail.com
+2026-02-08 22:18:05 INFO  UserService - Authentication successful | userId=122 | role=JOB_SEEKER
+2026-02-08 22:19:19 INFO  JobService - Job search request | role=Python Developer | location=Bangalore | exp=2 | salaryRange=400000–700000 | company=Cognizant | type=full time
+2026-02-08 22:22:54 INFO  ApplicationService - Job apply request | seekerId=122 | jobId=31
+2026-02-08 22:22:54 INFO  ApplicationService - Application saved | seekerId=122 | jobId=31
+2026-02-08 22:22:54 INFO  NotificationDAO - Creating notification for userId=123 | message=New application received for Job ID 31
+2026-02-08 22:22:54 INFO  NotificationDAO - Notification stored successfully for userId=123
+2026-02-08 22:22:54 INFO  ApplicationService - Employer notified | employerId=123 | jobId=31
+2026-02-08 22:31:27 INFO  NotificationDAO - Creating notification for userId=123 | message=Candidate withdrew application for Job ID 31
+2026-02-08 22:31:27 INFO  NotificationDAO - Notification stored successfully for userId=123
+2026-02-08 22:32:27 INFO  NotificationDAO - Fetching notifications for userId=122
+2026-02-08 22:32:27 INFO  NotificationDAO - Total notifications fetched for userId=122 : 1
+2026-02-08 22:32:27 INFO  NotificationDAO - Marking notifications as read for userId=122
+2026-02-08 22:32:27 INFO  NotificationDAO - Notifications marked as read for userId=122 | updatedRows=1
+2026-02-08 22:36:12 INFO  UserService - Login request received
+2026-02-08 22:36:12 INFO  UserDAO - Login attempt email=rahul123@gmail.com
+2026-02-08 22:36:12 INFO  UserDAO - Login successful email=rahul123@gmail.com
+2026-02-08 22:36:12 INFO  UserService - Authentication successful | userId=123 | role=EMPLOYER
+2026-02-08 22:36:19 INFO  ApplicationService - Fetching applicants | jobId=123
+2026-02-08 22:39:38 INFO  ApplicationService - Application status update | applicationId=25 | newStatus=SHORTLISTED
+2026-02-08 22:39:38 INFO  NotificationDAO - Creating notification for userId=122 | message=Your application for Job ID 31 is SHORTLISTED
+2026-02-08 22:39:38 INFO  NotificationDAO - Notification stored successfully for userId=122
+2026-02-08 22:41:11 INFO  ApplicationService - Application status update | applicationId=25 | newStatus=REJECTED
+2026-02-08 22:41:11 INFO  NotificationDAO - Creating notification for userId=122 | message=Your application for Job ID 31 is REJECTED
+2026-02-08 22:41:11 INFO  NotificationDAO - Notification stored successfully for userId=122
+2026-02-08 22:41:29 INFO  JobService - Fetching jobs for employerId=123
+2026-02-08 22:41:30 INFO  JobService - Fetching application count | jobId=31
+2026-02-08 22:44:55 INFO  JobService - Job update request | employerId=123 | jobId=31
+2026-02-08 22:44:55 INFO  JobDAO - Updating job | jobId=31 employerId=123
+2026-02-08 22:44:55 INFO  JobService - Job updated successfully | jobId=31
+2026-02-08 22:46:32 INFO  JobService - Job close request | employerId=123 | jobId=31
+2026-02-08 22:46:32 INFO  JobDAO - Closing job | jobId=31 employerId=123
+2026-02-08 22:46:53 INFO  JobService - Job reopen request | employerId=123 | jobId=31
+2026-02-08 22:46:53 INFO  JobDAO - Reopening job | jobId=31 employerId=123
+2026-02-08 22:47:18 INFO  NotificationDAO - Fetching notifications for userId=123
+2026-02-08 22:47:18 INFO  NotificationDAO - Total notifications fetched for userId=123 : 2
+2026-02-08 22:51:12 INFO  EmployerService - Company profile update requested for employerId=123
+2026-02-08 22:51:12 INFO  EmployerService - Company profile updated for employerId=123
+2026-02-08 22:52:40 INFO  EmployerService - Password change request for employerId=123
+2026-02-08 22:52:40 INFO  UserDAO - Password change requested userId=123
+2026-02-08 22:52:40 INFO  UserDAO - Password updated successfully userId=123
+2026-02-08 22:52:40 INFO  EmployerService - Password changed successfully for employerId=123
+2026-02-08 22:54:20 INFO  UserDAO - Password reset via forgot-password email=rahul123@gmail.com
+2026-02-08 22:54:20 INFO  UserDAO - Password reset successful email=rahul123@gmail.com
